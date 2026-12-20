@@ -28,6 +28,7 @@
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+    [id] { scroll-margin-top: 90px; }
 
     body {
       background: var(--bg);
@@ -74,8 +75,8 @@
 
     /* Nav */
     nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
+      position: sticky;
+      top: 0;
       z-index: 100;
       display: flex;
       align-items: center;
@@ -148,7 +149,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 140px 24px 100px;
+      padding: 80px 24px 100px;
       text-align: center;
     }
 
@@ -507,18 +508,27 @@
     .footer-logo { font-family: 'Noto Serif', serif; font-size: 1.05rem; color: var(--accent); }
     .footer-note { font-size: 0.75rem; color: var(--text-hint); max-width: 400px; line-height: 1.6; }
 
-    .nav-play { padding: 10px 20px; font-size: 0.82rem; }
+    .nav-play { padding: 10px 20px; font-size: 0.82rem; white-space: nowrap; }
+    .nav-play-short { display: none; }
     .hero-curewatch { margin-top: 14px; font-size: 0.82rem; }
     .hero-curewatch a { color: var(--teal); text-decoration: none; border-bottom: 1px solid var(--teal-soft); }
 
     @media (max-width: 700px) {
-      nav { padding: 14px 20px; }
+      nav { padding: 14px 16px; gap: 10px; }
+      .nav-left { gap: 10px; }
+      .nav-logo { font-size: 1.25rem; }
+      .lang-btn { padding: 4px 9px; }
       .nav-links { gap: 0; }
       .nav-links li:not(.nav-cw) { display: none; }
-      .nav-left { gap: 14px; }
-      .nav-play { padding: 10px 12px; }
-      .nav-play-text { display: none; }
+      .nav-links a { font-size: 0.74rem; }
+      .nav-play { padding: 8px 12px; font-size: 0.76rem; flex-shrink: 0; }
+      .nav-play svg, .nav-play-text { display: none; }
+      .nav-play-short { display: inline; }
       footer { padding: 28px 20px; }
+    }
+    @media (max-width: 370px) {
+      nav { padding: 12px; gap: 8px; }
+      .lang-btn { padding: 4px 7px; }
     }
 
     /* Hide/show lang content */
@@ -564,7 +574,7 @@
       <li class="nav-cw"><a href="/curewatch/">Curewatch</a></li>
     </ul>
     <a href="https://play.google.com/store/apps/details?id=com.sockret.play" class="btn-primary nav-play" target="_blank" rel="noopener" aria-label="Google Play">
-      <svg width="14" height="15" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M3.6.9a1.9 1.9 0 0 0-.9 1.7v20.8c0 .7.3 1.3.9 1.7l11.1-12.1L3.6.9z"/><path d="M19.6 9.6 15.9 7.4 12.3 13l3.6 5.6 3.7-2.2c1.4-.8 1.4-2.9 0-3.8z"/><path d="M3.6.9 15.9 7.4 12.3 13 3.6.9z"/><path d="m3.6 25.1 8.7-12.1 3.6 5.6L3.6 25.1z"/></svg><span class="nav-play-text">Google Play</span>
+      <svg width="14" height="15" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M3.6.9a1.9 1.9 0 0 0-.9 1.7v20.8c0 .7.3 1.3.9 1.7l11.1-12.1L3.6.9z"/><path d="M19.6 9.6 15.9 7.4 12.3 13l3.6 5.6 3.7-2.2c1.4-.8 1.4-2.9 0-3.8z"/><path d="M3.6.9 15.9 7.4 12.3 13 3.6.9z"/><path d="m3.6 25.1 8.7-12.1 3.6 5.6L3.6 25.1z"/></svg><span class="nav-play-text">Google Play</span><span class="nav-play-short"><span data-en>Get app</span><span data-sv>Hämta</span></span>
     </a>
   </nav>
 
@@ -868,7 +878,7 @@
           <div class="support-card-text" data-sv>
             Sockret byggs och underhålls av en person, och förblir gratis och uppdateras regelbundet. Om appen har gjort din diabetesvardag lite enklare hjälper ett litet bidrag till att hålla den igång. Hur som helst, tack för att du är här.
           </div>
-          <a href="https://buymeacoffee.com/sockret" class="support-card-btn" target="_blank">
+          <a href="https://buymeacoffee.com/sockret" class="support-card-btn" target="_blank" rel="noopener">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M4.5 9.5h12v6a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4z"/>
               <path d="M16.5 10.5h1.5a2.5 2.5 0 0 1 0 5h-1.5"/>
@@ -912,8 +922,12 @@
   <script>
     function setLang(lang) {
       document.body.classList.toggle('sv', lang === 'sv');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-      document.getElementById('btn-sv').classList.toggle('active', lang === 'sv');
+      document.documentElement.lang = lang;
+      ['en', 'sv'].forEach(l => {
+        const btn = document.getElementById('btn-' + l);
+        btn.classList.toggle('active', l === lang);
+        btn.setAttribute('aria-pressed', String(l === lang));
+      });
       localStorage.setItem('sockret-lang', lang);
     }
 
