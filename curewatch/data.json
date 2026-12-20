@@ -1,0 +1,243 @@
+{
+  "lastUpdated": "2026-12-20",
+  "verdict": {
+    "answer": "no",
+    "en": "Not yet. Several approaches have made people insulin-free in trials, but every one of them is still experimental, and most still need lifelong immune-suppressing drugs.",
+    "sv": "Inte än. Flera metoder har gjort människor insulinfria i studier, men alla är fortfarande experimentella, och de flesta kräver fortfarande livslånga immunhämmande läkemedel."
+  },
+  "stages": [
+    { "en": "Lab", "sv": "Labb" },
+    { "en": "Early trials", "sv": "Tidiga studier" },
+    { "en": "Pivotal trial", "sv": "Avgörande studie" },
+    { "en": "Filed", "sv": "Ansökt" },
+    { "en": "Approved", "sv": "Godkänd" }
+  ],
+  "tracks": [
+    {
+      "id": "sana-hypoimmune",
+      "name": "Sana UP421 / SC451",
+      "kind": "cure",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "Gene-edited \"hypoimmune\" islet cells that hide from the immune system, so no immunosuppression is needed.",
+        "sv": "Genredigerade \"hypoimmuna\" ö-celler som gömmer sig för immunförsvaret, så att inga immunhämmande läkemedel behövs."
+      },
+      "status": {
+        "en": "One patient in Uppsala still making their own insulin after 14 months with no immunosuppression. The stem-cell version, SC451, is expected to enter a Phase 1/2 trial; Sana aims to share data in 2027.",
+        "sv": "En patient i Uppsala producerar fortfarande eget insulin efter 14 månader utan immunhämning. Stamcellsversionen SC451 väntas gå in i en fas 1/2-studie; Sana siktar på att visa data 2027."
+      },
+      "updated": "2026-11-05",
+      "sources": [
+        { "label": "Sana Q3 2026", "url": "https://www.globenewswire.com/news-release/2026/11/05/3397063/0/en/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates.html" }
+      ]
+    },
+    {
+      "id": "vertex-vx017",
+      "name": "Vertex VX-017",
+      "kind": "cure",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "Stem-cell grown islet cells for any blood type. Needs immunosuppression.",
+        "sv": "Ö-celler odlade från stamceller, för alla blodgrupper. Kräver immunhämning."
+      },
+      "status": {
+        "en": "Phase 1/2 trial enrolling and dosing, with FDA Fast Track. Vertex plans to start pivotal development in 2027.",
+        "sv": "Fas 1/2-studie pågår med FDA Fast Track. Vertex planerar avgörande studier från 2027."
+      },
+      "updated": "2026-11-02",
+      "sources": [
+        { "label": "Vertex Q3 2026", "url": "https://www.nasdaq.com/press-release/vertex-reports-third-quarter-2026-financial-results-2026-11-02" }
+      ]
+    },
+    {
+      "id": "vertex-zimislecel",
+      "name": "Vertex zimislecel (VX-880)",
+      "kind": "cure",
+      "stage": 2,
+      "state": "stalled",
+      "approach": {
+        "en": "Stem-cell grown islet cells infused into the liver. Needs immunosuppression. Only for blood types A and AB.",
+        "sv": "Ö-celler odlade från stamceller som förs in i levern. Kräver immunhämning. Endast för blodgrupp A och AB."
+      },
+      "status": {
+        "en": "Reached a pivotal trial and made most patients insulin-free, but Vertex has shifted its focus to VX-017. No regulatory filing yet.",
+        "sv": "Nådde en avgörande studie och gjorde de flesta patienter insulinfria, men Vertex har flyttat fokus till VX-017. Ingen ansökan än."
+      },
+      "updated": "2026-11-02",
+      "sources": [
+        { "label": "Vertex Q3 2026", "url": "https://www.nasdaq.com/press-release/vertex-reports-third-quarter-2026-financial-results-2026-11-02" }
+      ]
+    },
+    {
+      "id": "eledon-tegoprubart",
+      "name": "Islet transplant + tegoprubart",
+      "kind": "cure",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "Donor islet transplants with a gentler anti-rejection drug (Eledon, University of Chicago).",
+        "sv": "Transplantation av donerade ö-celler med ett skonsammare avstötningsläkemedel (Eledon, University of Chicago)."
+      },
+      "status": {
+        "en": "12 of 12 participants off insulin injections about 10 months after transplant. Small study without a control group, and donor islets are scarce.",
+        "sv": "12 av 12 deltagare slutade injicera insulin cirka 10 månader efter transplantationen. Liten studie utan kontrollgrupp, och donerade ö-celler är en bristvara."
+      },
+      "updated": "2026-06-08",
+      "sources": [
+        { "label": "Breakthrough T1D UK", "url": "https://breakthrought1d.org.uk/news/12-of-12-trial-participants-are-no-longer-injecting-insulin-thanks-to-new-immunosuppressive-drug-tegoprubart/" }
+      ]
+    },
+    {
+      "id": "kriya-288",
+      "name": "Kriya KRIYA.288",
+      "kind": "treatment",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "One-time gene therapy that makes muscle soak up glucose when it runs high, working around the pancreas.",
+        "sv": "Engångsgenterapi som får musklerna att ta upp glukos när det är högt, förbi bukspottkörteln."
+      },
+      "status": {
+        "en": "First person dosed in the Phase 1/2 RELIEVE trial, the first in-body gene therapy tried for type 1. Safety is the first question.",
+        "sv": "Första personen har fått behandling i fas 1/2-studien RELIEVE, den första genterapin i kroppen som prövas för typ 1. Säkerhet är första frågan."
+      },
+      "updated": "2026-12-17",
+      "sources": [
+        { "label": "Kriya", "url": "https://biospace.com/press-releases/kriya-announces-worlds-first-participant-dosed-with-in-vivo-gene-therapy-for-type-1-diabetes" }
+      ]
+    },
+    {
+      "id": "sab-142",
+      "name": "SAB BIO SAB-142",
+      "kind": "delay",
+      "stage": 2,
+      "state": "active",
+      "approach": {
+        "en": "A fully human immunotherapy that tries to stop the immune attack soon after diagnosis, to save remaining beta cells.",
+        "sv": "En helt human immunterapi som försöker stoppa immunangreppet strax efter diagnos, för att rädda kvarvarande betaceller."
+      },
+      "status": {
+        "en": "Enrollment complete in the registrational SAFEGUARD trial (177 people aged 5 to 40). Results expected around the turn of 2027 to 2028.",
+        "sv": "Rekryteringen klar i den registreringsgrundande studien SAFEGUARD (177 personer, 5 till 40 år). Resultat väntas runt årsskiftet 2027/2028."
+      },
+      "updated": "2026-12-17",
+      "sources": [
+        { "label": "SAB BIO", "url": "https://globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html" }
+      ]
+    },
+    {
+      "id": "teplizumab",
+      "name": "Teplizumab (Tzield)",
+      "kind": "delay",
+      "stage": 4,
+      "state": "active",
+      "approach": {
+        "en": "Antibody that slows the immune attack. Delays type 1, does not cure it.",
+        "sv": "Antikropp som bromsar immunangreppet. Fördröjer typ 1, botar den inte."
+      },
+      "status": {
+        "en": "Approved in the US to delay stage 3 in people at risk, and since June 2026 also for children aged 8 to 17 who were recently diagnosed.",
+        "sv": "Godkänd i USA för att skjuta upp stadium 3 hos personer i riskzonen, och sedan juni 2026 även för barn 8 till 17 år som nyligen fått diagnosen."
+      },
+      "updated": "2026-06-12",
+      "sources": [
+        { "label": "FDA", "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3" }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "tag": "milestone",
+      "track": "kriya-288",
+      "title": { "en": "First person dosed with an in-body gene therapy for type 1", "sv": "Första personen behandlad med genterapi i kroppen för typ 1" },
+      "body": {
+        "en": "Kriya dosed the first participant in its Phase 1/2 RELIEVE trial of KRIYA.288, a one-time muscle injection meant to help the body clear glucose without relying on the pancreas. It is very early, and the trial is about safety first.",
+        "sv": "Kriya har behandlat den första deltagaren i fas 1/2-studien RELIEVE med KRIYA.288, en engångsinjektion i muskeln som ska hjälpa kroppen att ta hand om glukos utan bukspottkörteln. Det är mycket tidigt och studien handlar först om säkerhet."
+      },
+      "sources": [
+        { "label": "Kriya press release", "url": "https://biospace.com/press-releases/kriya-announces-worlds-first-participant-dosed-with-in-vivo-gene-therapy-for-type-1-diabetes" }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "milestone",
+      "track": "sab-142",
+      "title": { "en": "SAB-142 pivotal trial fully enrolled", "sv": "Avgörande studie av SAB-142 fullrekryterad" },
+      "body": {
+        "en": "SAB BIO randomized 177 newly diagnosed people into its SAFEGUARD trial, more than planned. Topline results are expected in late 2027 or early 2028.",
+        "sv": "SAB BIO har lottat in 177 nydiagnostiserade personer i studien SAFEGUARD, fler än planerat. Huvudresultat väntas i slutet av 2027 eller början av 2028."
+      },
+      "sources": [
+        { "label": "SAB BIO press release", "url": "https://globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html" }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "tag": "progress",
+      "track": "sana-hypoimmune",
+      "title": { "en": "Sana prepares its stem-cell trial with Mayo Clinic", "sv": "Sana förbereder sin stamcellsstudie med Mayo Clinic" },
+      "body": {
+        "en": "Sana expects to start a Phase 1/2 trial of SC451, its stem-cell hypoimmune islets, and announced a collaboration with Mayo Clinic. The 14-month results from the single Uppsala patient were published in NEJM.",
+        "sv": "Sana räknar med att starta en fas 1/2-studie av SC451, sina hypoimmuna ö-celler från stamceller, och har inlett ett samarbete med Mayo Clinic. 14-månadersresultaten från patienten i Uppsala publicerades i NEJM."
+      },
+      "sources": [
+        { "label": "Sana Q3 2026", "url": "https://www.globenewswire.com/news-release/2026/11/05/3397063/0/en/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates.html" }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "tag": "setback",
+      "track": "vertex-zimislecel",
+      "title": { "en": "Vertex shifts focus from zimislecel to VX-017", "sv": "Vertex flyttar fokus från zimislecel till VX-017" },
+      "body": {
+        "en": "Vertex said it will put its effort into VX-017, which can work for any blood type, rather than zimislecel, which only suits blood types A and AB. VX-017 is in Phase 1/2 with FDA Fast Track and should move to pivotal trials in 2027. This pushes the first stem-cell islet approval further out.",
+        "sv": "Vertex satsar på VX-017, som kan fungera för alla blodgrupper, i stället för zimislecel som bara passar blodgrupp A och AB. VX-017 är i fas 1/2 med FDA Fast Track och ska gå vidare till avgörande studier 2027. Det skjuter upp det första godkännandet av ö-celler från stamceller."
+      },
+      "sources": [
+        { "label": "Vertex Q3 2026", "url": "https://www.nasdaq.com/press-release/vertex-reports-third-quarter-2026-financial-results-2026-11-02" }
+      ]
+    },
+    {
+      "date": "2026-06-12",
+      "tag": "milestone",
+      "track": "teplizumab",
+      "title": { "en": "FDA approves teplizumab for recently diagnosed children", "sv": "FDA godkänner teplizumab för nyligen diagnostiserade barn" },
+      "body": {
+        "en": "Tzield got accelerated approval to slow the loss of insulin production in children aged 8 to 17 recently diagnosed with stage 3 type 1. It slows the disease; it does not cure it.",
+        "sv": "Tzield fick ett påskyndat godkännande för att bromsa förlusten av insulinproduktion hos barn 8 till 17 år som nyligen fått typ 1 i stadium 3. Det bromsar sjukdomen men botar den inte."
+      },
+      "sources": [
+        { "label": "FDA", "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3" }
+      ]
+    },
+    {
+      "date": "2026-06-08",
+      "tag": "progress",
+      "track": "eledon-tegoprubart",
+      "title": { "en": "12 of 12 islet recipients off insulin with tegoprubart", "sv": "12 av 12 ö-cellsmottagare fria från insulin med tegoprubart" },
+      "body": {
+        "en": "At ADA 2026, the University of Chicago reported that all 12 people who got donor islets with tegoprubart stopped injecting insulin, without the kidney and nerve side effects of older anti-rejection drugs. It is a small study, and donor islets remain scarce.",
+        "sv": "På ADA 2026 rapporterade University of Chicago att alla 12 som fick donerade ö-celler med tegoprubart slutade injicera insulin, utan de njur- och nervbiverkningar som äldre avstötningsläkemedel ger. Studien är liten och donerade ö-celler är fortfarande en bristvara."
+      },
+      "sources": [
+        { "label": "Breakthrough T1D UK", "url": "https://breakthrought1d.org.uk/news/12-of-12-trial-participants-are-no-longer-injecting-insulin-thanks-to-new-immunosuppressive-drug-tegoprubart/" }
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "tag": "progress",
+      "track": "sana-hypoimmune",
+      "title": { "en": "Uppsala patient still making insulin at 14 months, no immunosuppression", "sv": "Patienten i Uppsala gör fortfarande insulin efter 14 månader, utan immunhämning" },
+      "body": {
+        "en": "Sana reported that the gene-edited islet cells transplanted into one person in Uppsala, Sweden, are still alive and producing insulin after 14 months, with no immune-suppressing drugs. It is one patient and a low dose, so it is a proof of concept rather than a cure.",
+        "sv": "Sana rapporterade att de genredigerade ö-cellerna som transplanterades till en person i Uppsala fortfarande lever och producerar insulin efter 14 månader, utan immunhämmande läkemedel. Det är en patient och en låg dos, så det är ett principbevis snarare än ett botemedel."
+      },
+      "sources": [
+        { "label": "Sana press release", "url": "https://www.globenewswire.com/news-release/2026/03/13/3255502/0/en/Sana-Biotechnology-Announces-Continued-Positive-Clinical-Results-Through-14-Months-from-Type-1-Diabetes-Study-of-Islet-Cell-Transplantation-Without-Immunosuppression.html" }
+      ]
+    }
+  ]
+}

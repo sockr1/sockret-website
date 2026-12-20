@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curewatch · Is type 1 diabetes cured yet?</title>
+  <meta name="description" content="Curewatch tracks how close we are to a cure for type 1 diabetes: every serious approach, where it stands, and what changed this week, with sources." />
+  <link rel="icon" type="image/x-icon" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:           #F5F0EB;
+      --card:         #EDE8E2;
+      --card-deep:    #E4DDD5;
+      --text:         #3D3240;
+      --text-soft:    #7A6E82;
+      --text-hint:    #B0A4BA;
+      --accent:       #5C4A6E;
+      --accent-light: #7A6490;
+      --accent-soft:  #EAE4F0;
+      --teal:         #4A8C7A;
+      --teal-soft:    #C5D8D1;
+      --amber:        #B7813A;
+      --amber-soft:   #F1E2CC;
+      --rose:         #C24A4A;
+      --rose-soft:    #F2DCE0;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 { font-family: 'Noto Serif', serif; }
+    a { color: var(--accent); }
+
+    /* Nav, shared look with the Sockret page */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 40px;
+      background: rgba(245, 240, 235, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(92, 74, 110, 0.08);
+      gap: 16px;
+    }
+    .nav-left { display: flex; align-items: center; gap: 20px; }
+    .site-tabs { display: flex; gap: 4px; background: var(--card); border-radius: 10px; padding: 4px; }
+    .site-tabs a {
+      font-family: 'Noto Serif', serif; font-size: 0.95rem;
+      color: var(--text-soft); text-decoration: none;
+      padding: 5px 14px; border-radius: 7px;
+    }
+    .site-tabs a[aria-current="page"] { background: var(--bg); color: var(--accent); box-shadow: 0 1px 3px rgba(61,50,64,0.08); }
+    .lang-toggle { display: flex; gap: 6px; }
+    .lang-btn {
+      background: transparent; border: 1.5px solid rgba(92,74,110,0.2);
+      color: var(--text-soft); font-family: 'Noto Sans', sans-serif;
+      font-size: 0.75rem; letter-spacing: 0.06em;
+      padding: 5px 12px; border-radius: 8px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); border-color: var(--accent); color: #F5F0EB; }
+
+    [data-sv] { display: none; }
+    body.sv [data-en] { display: none; }
+    body.sv [data-sv] { display: revert; }
+
+    main { max-width: 1000px; margin: 0 auto; padding: 0 24px 80px; }
+
+    /* Verdict */
+    .verdict { text-align: center; padding: 80px 0 56px; }
+    .question { font-family: 'Noto Serif', serif; font-size: clamp(1.1rem, 3vw, 1.5rem); color: var(--text-soft); }
+    .answer {
+      font-family: 'Noto Serif', serif; font-weight: 600;
+      font-size: clamp(5rem, 18vw, 10rem); line-height: 1;
+      letter-spacing: -0.04em; color: var(--rose); margin: 18px 0 24px;
+    }
+    .answer.yes { color: var(--teal); }
+    .verdict-text { max-width: 560px; margin: 0 auto; color: var(--text-soft); font-size: 1.02rem; }
+    .meta { margin-top: 20px; font-size: 0.78rem; color: var(--text-hint); }
+
+    /* Sections */
+    .section-label { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--teal); margin-bottom: 10px; }
+    h2 { font-size: clamp(1.5rem, 3.5vw, 2rem); letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 10px; }
+    .lede { color: var(--text-soft); max-width: 560px; margin-bottom: 28px; font-size: 0.95rem; }
+    section { padding-top: 48px; }
+
+    /* Legend */
+    .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.76rem; color: var(--text-soft); margin-bottom: 18px; }
+    .legend span::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+    .legend .l-cure::before { background: var(--accent); }
+    .legend .l-treatment::before { background: var(--teal); }
+    .legend .l-delay::before { background: var(--amber); }
+
+    /* Tracker cards */
+    .tracks { display: flex; flex-direction: column; gap: 12px; }
+    .track { background: var(--card); border-radius: 18px; padding: 22px 24px; border: 1px solid rgba(92,74,110,0.06); }
+    .track-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    .track h3 { font-size: 1.05rem; letter-spacing: -0.01em; }
+    .pill { font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: 6px; font-weight: 500; }
+    .pill.cure { background: var(--accent-soft); color: var(--accent); }
+    .pill.treatment { background: var(--teal-soft); color: #2F6657; }
+    .pill.delay { background: var(--amber-soft); color: #7D5520; }
+    .pill.stalled { background: var(--rose-soft); color: var(--rose); margin-left: 6px; }
+    .approach { font-size: 0.86rem; color: var(--text-soft); margin: 4px 0 14px; }
+
+    .stagebar { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin-bottom: 6px; }
+    .stagebar div { height: 8px; border-radius: 4px; background: var(--card-deep); }
+    .track.cure .stagebar .on { background: var(--accent); }
+    .track.treatment .stagebar .on { background: var(--teal); }
+    .track.delay .stagebar .on { background: var(--amber); }
+    .track.stalled .stagebar .on { background: repeating-linear-gradient(45deg, var(--text-hint) 0 6px, var(--card-deep) 6px 10px); }
+    .stagelabels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; font-size: 0.66rem; color: var(--text-hint); margin-bottom: 14px; }
+    .stagelabels .here { color: var(--text); font-weight: 500; }
+    .status { font-size: 0.88rem; }
+    .track-foot { margin-top: 10px; font-size: 0.74rem; color: var(--text-hint); }
+    .track-foot a { color: var(--text-soft); }
+
+    /* Feed */
+    .feed { list-style: none; border-left: 2px solid var(--card-deep); margin-left: 6px; }
+    .feed li { position: relative; padding: 0 0 28px 24px; }
+    .feed li::before {
+      content: ''; position: absolute; left: -7px; top: 6px;
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--bg); border: 2px solid var(--accent);
+    }
+    .feed li.milestone::before { background: var(--teal); border-color: var(--teal); }
+    .feed li.setback::before { background: var(--rose); border-color: var(--rose); }
+    .feed time { font-size: 0.74rem; color: var(--text-hint); letter-spacing: 0.04em; }
+    .feed h3 { font-size: 1rem; margin: 2px 0 4px; letter-spacing: -0.01em; }
+    .feed p { font-size: 0.88rem; color: var(--text-soft); max-width: 640px; }
+    .feed .src { font-size: 0.74rem; margin-top: 4px; }
+    .tag { font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; margin-left: 8px; color: var(--text-soft); }
+
+    .note {
+      margin-top: 40px; padding: 16px 18px; background: var(--accent-soft);
+      border-radius: 12px; font-size: 0.8rem; color: var(--accent); line-height: 1.65;
+    }
+    .error { color: var(--rose); text-align: center; padding: 40px 0; }
+
+    footer {
+      border-top: 1px solid rgba(92,74,110,0.08);
+      padding: 28px 40px; display: flex; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px; font-size: 0.75rem; color: var(--text-hint);
+    }
+    footer a { color: var(--text-hint); }
+
+    @media (max-width: 700px) {
+      nav { padding: 12px 16px; }
+      .site-tabs a { padding: 5px 10px; font-size: 0.88rem; }
+      .verdict { padding-top: 56px; }
+      .stagelabels { font-size: 0.58rem; }
+      footer { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-left">
+      <div class="site-tabs">
+        <a href="/">Sockret</a>
+        <a href="/curewatch/" aria-current="page">Curewatch</a>
+      </div>
+    </div>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('en')" id="btn-en">EN</button>
+      <button class="lang-btn" onclick="setLang('sv')" id="btn-sv">SV</button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="verdict">
+      <p class="question" data-en>Is there a cure for type 1 diabetes yet?</p>
+      <p class="question" data-sv>Finns det ett botemedel mot typ 1-diabetes än?</p>
+      <p class="answer" id="answer" aria-live="polite">…</p>
+      <p class="verdict-text" id="verdict-text"></p>
+      <p class="meta"><span data-en>Last checked</span><span data-sv>Senast kontrollerad</span> <span id="updated"></span> · <span data-en>Updated every Monday</span><span data-sv>Uppdateras varje måndag</span></p>
+    </div>
+
+    <section id="tracker">
+      <p class="section-label" data-en>The tracker</p>
+      <p class="section-label" data-sv>Bevakningen</p>
+      <h2 data-en>Where each approach stands</h2>
+      <h2 data-sv>Var varje metod står</h2>
+      <p class="lede" data-en>Every serious attempt to cure, replace or slow type 1, and how far it has come from the lab to approval.</p>
+      <p class="lede" data-sv>Varje seriöst försök att bota, ersätta eller bromsa typ 1, och hur långt det har kommit från labbet till godkännande.</p>
+      <div class="legend">
+        <span class="l-cure" data-en>Aims to cure</span><span class="l-cure" data-sv>Siktar på att bota</span>
+        <span class="l-treatment" data-en>New kind of treatment</span><span class="l-treatment" data-sv>Ny sorts behandling</span>
+        <span class="l-delay" data-en>Slows or delays</span><span class="l-delay" data-sv>Bromsar eller fördröjer</span>
+      </div>
+      <div class="tracks" id="tracks"></div>
+    </section>
+
+    <section id="updates">
+      <p class="section-label" data-en>What changed</p>
+      <p class="section-label" data-sv>Vad som hänt</p>
+      <h2 data-en>Latest updates</h2>
+      <h2 data-sv>Senaste nytt</h2>
+      <p class="lede" data-en>Newest first. Every entry links to where it came from.</p>
+      <p class="lede" data-sv>Nyast först. Varje inlägg länkar till källan.</p>
+      <ol class="feed" id="feed"></ol>
+    </section>
+
+    <p class="note" data-en>Curewatch summarises public news and company announcements. Early results are often small studies, and company press releases put things in the best light. Nothing here is medical advice; talk to your diabetes team about your own care.</p>
+    <p class="note" data-sv>Curewatch sammanfattar offentliga nyheter och företagsmeddelanden. Tidiga resultat kommer ofta från små studier, och pressmeddelanden visar det bästa ljuset. Inget här är medicinsk rådgivning; prata med ditt diabetesteam om din egen vård.</p>
+  </main>
+
+  <footer>
+    <span>Curewatch · <a href="/">sockret.app</a></span>
+    <span data-en>Spotted something we missed? Open an issue on <a href="https://github.com/sockr1/sockret-website">GitHub</a>.</span>
+    <span data-sv>Har vi missat något? Öppna ett ärende på <a href="https://github.com/sockr1/sockret-website">GitHub</a>.</span>
+  </footer>
+
+  <script>
+    let DATA = null;
+    let LANG = 'en';
+
+    function setLang(lang) {
+      LANG = lang;
+      document.body.classList.toggle('sv', lang === 'sv');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-sv').classList.toggle('active', lang === 'sv');
+      localStorage.setItem('sockret-lang', lang);
+      if (DATA) render();
+    }
+
+    const t = (obj) => (obj && (obj[LANG] || obj.en)) || '';
+
+    function el(tag, attrs, ...children) {
+      const node = document.createElement(tag);
+      for (const [k, v] of Object.entries(attrs || {})) {
+        if (k === 'class') node.className = v; else node.setAttribute(k, v);
+      }
+      for (const c of children) if (c != null) node.append(c);
+      return node;
+    }
+
+    function fmtDate(iso) {
+      const d = new Date(iso + 'T12:00:00Z');
+      return d.toLocaleDateString(LANG === 'sv' ? 'sv-SE' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+
+    function sourceLinks(sources) {
+      const frag = document.createDocumentFragment();
+      (sources || []).forEach((s, i) => {
+        if (!/^https:\/\//.test(s.url)) return;
+        if (i) frag.append(' · ');
+        frag.append(el('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.label));
+      });
+      return frag;
+    }
+
+    const KIND = {
+      cure: { en: 'Cure', sv: 'Bota' },
+      treatment: { en: 'Treatment', sv: 'Behandling' },
+      delay: { en: 'Delay', sv: 'Fördröja' }
+    };
+    const TAG = {
+      milestone: { en: 'Milestone', sv: 'Milstolpe' },
+      progress: { en: 'Progress', sv: 'Framsteg' },
+      setback: { en: 'Setback', sv: 'Bakslag' },
+      research: { en: 'Lab research', sv: 'Labbforskning' }
+    };
+
+    function render() {
+      const answer = document.getElementById('answer');
+      const yes = DATA.verdict.answer === 'yes';
+      answer.textContent = yes ? (LANG === 'sv' ? 'JA' : 'YES') : (LANG === 'sv' ? 'NEJ' : 'NO');
+      answer.classList.toggle('yes', yes);
+      document.getElementById('verdict-text').textContent = t(DATA.verdict);
+      document.getElementById('updated').textContent = fmtDate(DATA.lastUpdated);
+
+      const tracks = document.getElementById('tracks');
+      tracks.replaceChildren();
+      const sorted = [...DATA.tracks].sort((a, b) =>
+        (a.kind === 'cure' ? 0 : a.kind === 'treatment' ? 1 : 2) - (b.kind === 'cure' ? 0 : b.kind === 'treatment' ? 1 : 2));
+      for (const tr of sorted) {
+        const stalled = tr.state === 'stalled';
+        const bar = el('div', { class: 'stagebar', role: 'img',
+          'aria-label': t(DATA.stages[tr.stage]) });
+        const labels = el('div', { class: 'stagelabels' });
+        DATA.stages.forEach((s, i) => {
+          bar.append(el('div', { class: i <= tr.stage ? 'on' : '' }));
+          labels.append(el('span', { class: i === tr.stage ? 'here' : '' }, t(s)));
+        });
+        const pills = el('span', {},
+          el('span', { class: 'pill ' + tr.kind }, t(KIND[tr.kind])),
+          stalled ? el('span', { class: 'pill stalled' }, LANG === 'sv' ? 'Pausad' : 'Stalled') : null);
+        tracks.append(el('article', { class: 'track ' + tr.kind + (stalled ? ' stalled' : '') },
+          el('div', { class: 'track-head' }, el('h3', {}, tr.name), pills),
+          el('p', { class: 'approach' }, t(tr.approach)),
+          bar, labels,
+          el('p', { class: 'status' }, t(tr.status)),
+          el('p', { class: 'track-foot' },
+            (LANG === 'sv' ? 'Uppdaterad ' : 'Updated ') + fmtDate(tr.updated) + ' · ',
+            sourceLinks(tr.sources))
+        ));
+      }
+
+      const feed = document.getElementById('feed');
+      feed.replaceChildren();
+      const updates = [...DATA.updates].sort((a, b) => b.date.localeCompare(a.date));
+      for (const u of updates) {
+        feed.append(el('li', { class: u.tag },
+          el('time', { datetime: u.date }, fmtDate(u.date)),
+          el('span', { class: 'tag' }, t(TAG[u.tag])),
+          el('h3', {}, t(u.title)),
+          el('p', {}, t(u.body)),
+          el('p', { class: 'src' }, sourceLinks(u.sources))
+        ));
+      }
+    }
+
+    const saved = localStorage.getItem('sockret-lang');
+    if (saved) setLang(saved);
+    else if (navigator.language.startsWith('sv')) setLang('sv');
+
+    fetch('/curewatch/data.json', { cache: 'no-cache' })
+      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(d => { DATA = d; render(); })
+      .catch(() => {
+        document.getElementById('answer').textContent = '?';
+        document.getElementById('tracks').replaceChildren(
+          el('p', { class: 'error' }, 'Could not load the tracker. Try reloading the page.'));
+      });
+  </script>
+
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
