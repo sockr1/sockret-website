@@ -81,12 +81,13 @@
         "sv": "Transplantation av donerade ö-celler med ett skonsammare avstötningsläkemedel (Eledon, University of Chicago)."
       },
       "status": {
-        "en": "12 of 12 participants off insulin injections about 10 months after transplant. Small study without a control group, and donor islets are scarce.",
-        "sv": "12 av 12 deltagare slutade injicera insulin cirka 10 månader efter transplantationen. Liten studie utan kontrollgrupp, och donerade ö-celler är en bristvara."
+        "en": "12 of 12 participants off insulin injections about 10 months after transplant. Small study without a control group, and donor islets are scarce. In December 2026 Breakthrough T1D committed up to $20 million toward FDA approval.",
+        "sv": "12 av 12 deltagare slutade injicera insulin cirka 10 månader efter transplantationen. Liten studie utan kontrollgrupp, och donerade ö-celler är en bristvara. I december 2026 lovade Breakthrough T1D upp till 20 miljoner dollar för att nå ett FDA-godkännande."
       },
-      "updated": "2026-06-08",
+      "updated": "2026-12-17",
       "sources": [
-        { "label": "Breakthrough T1D UK", "url": "https://breakthrought1d.org.uk/news/12-of-12-trial-participants-are-no-longer-injecting-insulin-thanks-to-new-immunosuppressive-drug-tegoprubart/" }
+        { "label": "Breakthrough T1D UK", "url": "https://breakthrought1d.org.uk/news/12-of-12-trial-participants-are-no-longer-injecting-insulin-thanks-to-new-immunosuppressive-drug-tegoprubart/" },
+        { "label": "Investing.com (Eledon SEC filing)", "url": "https://www.investing.com/news/sec-filings/eledon-pharmaceuticals-enters-20-million-funding-agreement-with-breakthrough-t1d-93CH-5094806" }
       ]
     },
     {
@@ -148,6 +149,22 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-17",
+      "tag": "progress",
+      "track": "eledon-tegoprubart",
+      "title": {
+        "en": "Breakthrough T1D commits up to $20 million to tegoprubart for islet transplants",
+        "sv": "Breakthrough T1D satsar upp till 20 miljoner dollar på tegoprubart vid ö-cellstransplantation"
+      },
+      "body": {
+        "en": "Eledon signed a deal in which Breakthrough T1D pays up to $20 million, tied to development milestones, toward getting tegoprubart approved by the FDA to prevent rejection after islet transplants. Eledon pays it back only if the drug is approved and sells. This is funding, not new trial results, and no trial size or timeline was given.",
+        "sv": "Eledon har tecknat ett avtal där Breakthrough T1D betalar upp till 20 miljoner dollar, kopplat till delmål i utvecklingen, för att få tegoprubart godkänt av FDA mot avstötning efter ö-cellstransplantation. Eledon betalar bara tillbaka om läkemedlet godkänns och säljer. Det rör sig om finansiering, inte nya studieresultat, och ingen studiestorlek eller tidplan har angetts."
+      },
+      "sources": [
+        { "label": "Investing.com (Eledon SEC filing)", "url": "https://www.investing.com/news/sec-filings/eledon-pharmaceuticals-enters-20-million-funding-agreement-with-breakthrough-t1d-93CH-5094806" }
+      ]
+    },
     {
       "date": "2026-12-17",
       "tag": "milestone",
