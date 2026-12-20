@@ -2,8 +2,8 @@
   "lastUpdated": "2026-12-20",
   "verdict": {
     "answer": "no",
-    "en": "Not yet. Several approaches have made people insulin-free in trials, but every one of them is still experimental, and most still need lifelong immune-suppressing drugs.",
-    "sv": "Inte än. Flera metoder har gjort människor insulinfria i studier, men alla är fortfarande experimentella, och de flesta kräver fortfarande livslånga immunhämmande läkemedel."
+    "en": "Several approaches have made people insulin-free in trials, but every one of them is still experimental, and most still need lifelong immune-suppressing drugs.",
+    "sv": "Flera metoder har gjort människor insulinfria i studier, men alla är fortfarande experimentella, och de flesta kräver fortfarande livslånga immunhämmande läkemedel."
   },
   "stages": [
     { "en": "Lab", "sv": "Labb" },

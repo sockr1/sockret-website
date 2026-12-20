@@ -507,13 +507,17 @@
     .footer-logo { font-family: 'Noto Serif', serif; font-size: 1.05rem; color: var(--accent); }
     .footer-note { font-size: 0.75rem; color: var(--text-hint); max-width: 400px; line-height: 1.6; }
 
-    .nav-links a.nav-curewatch { color: var(--teal); }
+    .nav-play { padding: 10px 20px; font-size: 0.82rem; }
     .hero-curewatch { margin-top: 14px; font-size: 0.82rem; }
     .hero-curewatch a { color: var(--teal); text-decoration: none; border-bottom: 1px solid var(--teal-soft); }
 
     @media (max-width: 700px) {
       nav { padding: 14px 20px; }
-      .nav-links { display: none; }
+      .nav-links { gap: 0; }
+      .nav-links li:not(.nav-cw) { display: none; }
+      .nav-left { gap: 14px; }
+      .nav-play { padding: 10px 12px; }
+      .nav-play-text { display: none; }
       footer { padding: 28px 20px; }
     }
 
@@ -557,11 +561,10 @@
     <ul class="nav-links">
       <li><a href="#features" data-en>Features</a><a href="#features" data-sv>Funktioner</a></li>
       <li><a href="#setup" data-en>Setup</a><a href="#setup" data-sv>Kom igång</a></li>
-      <li><a href="#install" data-en>Install</a><a href="#install" data-sv>Installera</a></li>
-      <li><a href="/curewatch/" class="nav-curewatch">Curewatch</a></li>
+      <li class="nav-cw"><a href="/curewatch/">Curewatch</a></li>
     </ul>
-    <a href="#download" class="btn-primary" style="padding: 10px 20px; font-size: 0.82rem;">
-      <span data-en>Download</span><span data-sv>Ladda ner</span>
+    <a href="https://play.google.com/store/apps/details?id=com.sockret.play" class="btn-primary nav-play" target="_blank" rel="noopener" aria-label="Google Play">
+      <svg width="14" height="15" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M3.6.9a1.9 1.9 0 0 0-.9 1.7v20.8c0 .7.3 1.3.9 1.7l11.1-12.1L3.6.9z"/><path d="M19.6 9.6 15.9 7.4 12.3 13l3.6 5.6 3.7-2.2c1.4-.8 1.4-2.9 0-3.8z"/><path d="M3.6.9 15.9 7.4 12.3 13 3.6.9z"/><path d="m3.6 25.1 8.7-12.1 3.6 5.6L3.6 25.1z"/></svg><span class="nav-play-text">Google Play</span>
     </a>
   </nav>
 
@@ -582,9 +585,6 @@
       <a href="https://play.google.com/store/apps/details?id=com.sockret.play" class="btn-primary" target="_blank" rel="noopener">
         <svg width="14" height="15" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M3.6.9a1.9 1.9 0 0 0-.9 1.7v20.8c0 .7.3 1.3.9 1.7l11.1-12.1L3.6.9z"/><path d="M19.6 9.6 15.9 7.4 12.3 13l3.6 5.6 3.7-2.2c1.4-.8 1.4-2.9 0-3.8z"/><path d="M3.6.9 15.9 7.4 12.3 13 3.6.9z"/><path d="m3.6 25.1 8.7-12.1 3.6 5.6L3.6 25.1z"/></svg>
         <span data-en>Get it on Google Play</span><span data-sv>Hämta på Google Play</span>
-      </a>
-      <a href="#download" class="btn-secondary">
-        <span data-en>Download APK</span><span data-sv>Ladda ner APK</span>
       </a>
       <a href="#features" class="btn-secondary">
         <span data-en>See features</span><span data-sv>Se funktioner</span>
@@ -850,46 +850,9 @@
     </div>
   </div>
 
-  <!-- Install -->
-  <div id="install" class="install-outer">
-    <div class="install-wrap">
-      <p class="section-label" data-en>Installation</p>
-      <p class="section-label" data-sv>Installation</p>
-      <div class="divider"></div>
-      <h2 style="font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: 10px;" data-en>Installing outside the Play Store</h2>
-      <h2 style="font-size: clamp(1.6rem, 3.5vw, 2.2rem); margin-bottom: 10px;" data-sv>Installera direkt på Android</h2>
-      <p style="color: var(--text-soft); font-size: 0.9rem; max-width: 480px; line-height: 1.75;" data-en>Android shows a few extra prompts the first time. Here is exactly what to expect.</p>
-      <p style="color: var(--text-soft); font-size: 0.9rem; max-width: 480px; line-height: 1.75;" data-sv>Android visar några extra steg första gången. Här är exakt vad som händer.</p>
-      <div class="install-grid">
-        <div class="install-step">
-          <div class="install-n">01</div>
-          <h3 data-en>Tap Download</h3>
-          <h3 data-sv>Tryck Ladda ner</h3>
-          <p data-en>Your browser may warn that this type of file can harm your device. Tap <strong>Download anyway</strong>. This is a standard Android message for any APK file.</p>
-          <p data-sv>Din webbläsare kan varna om att filen kan skada enheten. Tryck <strong>Ladda ner ändå</strong>. Det är ett standardmeddelande för alla APK-filer.</p>
-        </div>
-        <div class="install-step">
-          <div class="install-n">02</div>
-          <h3 data-en>Open the file</h3>
-          <h3 data-sv>Öppna filen</h3>
-          <p data-en>Once downloaded, tap the notification or find the file in your Downloads folder and tap it to begin installation.</p>
-          <p data-sv>När nedladdningen är klar, tryck på aviseringen eller hitta filen i mappen Nedladdningar och tryck på den.</p>
-        </div>
-        <div class="install-step">
-          <div class="install-n">03</div>
-          <h3 data-en>Allow installation</h3>
-          <h3 data-sv>Tillåt installation</h3>
-          <p data-en>Android may ask to allow your browser to install apps. Tap <strong>Settings, Allow from this source</strong>, then go back and tap Install.</p>
-          <p data-sv>Android kan fråga om att tillåta din webbläsare att installera appar. Tryck <strong>Inställningar, Tillåt från denna källa</strong>, gå tillbaka och tryck Installera.</p>
-        </div>
-        <div class="install-step">
-          <div class="install-n">04</div>
-          <h3 data-en>Install and open</h3>
-          <h3 data-sv>Installera och öppna</h3>
-          <p data-en>Tap <strong>Install</strong> on the confirmation screen. Once done, tap <strong>Open</strong>. You will not need to repeat these steps for future updates.</p>
-          <p data-sv>Tryck <strong>Installera</strong> på bekräftelseskärmen. När det är klart, tryck <strong>Öppna</strong>. Du behöver inte upprepa dessa steg för framtida uppdateringar.</p>
-        </div>
-      </div>
+  <!-- Support -->
+  <div id="support" class="install-outer">
+    <div class="install-wrap" style="padding: 0; background: none;">
       <div class="support-card">
         <div class="support-card-icon">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#F5F0EB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -900,10 +863,10 @@
         </div>
         <div class="support-card-body">
           <div class="support-card-text" data-en>
-            Sockret is built and maintained by one person, and distributed directly so it stays free and updated regularly. If it has made managing diabetes a little easier, a small contribution helps keep it going. Either way, thank you for being here.
+            Sockret is built and maintained by one person, and stays free and updated regularly. If it has made managing diabetes a little easier, a small contribution helps keep it going. Either way, thank you for being here.
           </div>
           <div class="support-card-text" data-sv>
-            Sockret byggs och underhålls av en person, och distribueras direkt så att den förblir gratis och uppdateras regelbundet. Om appen har gjort din diabetesvardag lite enklare hjälper ett litet bidrag till att hålla den igång. Hur som helst, tack för att du är här.
+            Sockret byggs och underhålls av en person, och förblir gratis och uppdateras regelbundet. Om appen har gjort din diabetesvardag lite enklare hjälper ett litet bidrag till att hålla den igång. Hur som helst, tack för att du är här.
           </div>
           <a href="https://buymeacoffee.com/sockret" class="support-card-btn" target="_blank">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -931,11 +894,6 @@
       <a href="https://play.google.com/store/apps/details?id=com.sockret.play" class="btn-primary" target="_blank" rel="noopener">
         <svg width="14" height="15" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M3.6.9a1.9 1.9 0 0 0-.9 1.7v20.8c0 .7.3 1.3.9 1.7l11.1-12.1L3.6.9z"/><path d="M19.6 9.6 15.9 7.4 12.3 13l3.6 5.6 3.7-2.2c1.4-.8 1.4-2.9 0-3.8z"/><path d="M3.6.9 15.9 7.4 12.3 13 3.6.9z"/><path d="m3.6 25.1 8.7-12.1 3.6 5.6L3.6 25.1z"/></svg>
         <span data-en>Get it on Google Play</span><span data-sv>Hämta på Google Play</span>
-      </a>
-      <a href="https://github.com/sockr1/Sockret/releases/download/v1.0.6/Sockret.v1.0.6.apk" class="btn-secondary">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        <span data-en>Download APK (v1.0.6)</span>
-        <span data-sv>Ladda ner APK (v1.0.6)</span>
       </a>
     </div>
     <p class="hero-note" style="margin-top: 16px;" data-en>Around 12 MB · Android 8.0+ · No account required</p>
