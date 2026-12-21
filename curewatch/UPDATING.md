@@ -24,7 +24,15 @@ Nothing is published until the PR is merged.
      `track` (a track `id`, or omit), `title` and `body` in `en` and `sv`, and `sources`.
    - Update a track's `stage` (0 Lab, 1 Early trials, 2 Pivotal trial, 3 Filed, 4 Approved),
      `state` (`active` or `stalled`), `status`, `updated` and `sources` when it changed.
+   - Keep every track's news links current; the page shows both on the card:
+     - `latest` is the newest article about that effort: `date` (the article's), `title` in `en` and `sv`,
+       `source` (publisher) and `url`. Check every track each week, even when its `status` has not changed,
+       and replace `latest` when there is something newer that you have opened. Link the article itself, not a
+       home page. The rules on sources in step 3 apply.
+     - `more` is a page that always lists new items (`label` and `url`), usually the company's newsroom.
+       Change it only if the page moves or stops working.
    - Add a new track only for an approach that has reached human trials or is unusually important.
+     A new track needs `latest` and `more` too.
      `kind` is `cure`, `treatment` (new way to manage, not a cure) or `delay`.
    - Set `lastUpdated` to the run date. Change `verdict` only if something is actually approved as a cure.
 5. Tone: plain, calm, no hype. Say the size and limits of a study (one patient, no control group,
