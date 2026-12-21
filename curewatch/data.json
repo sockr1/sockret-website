@@ -24,11 +24,26 @@
         "sv": "Genredigerade \"hypoimmuna\" ö-celler som gömmer sig för immunförsvaret, så att inga immunhämmande läkemedel behövs."
       },
       "status": {
-        "en": "One patient in Uppsala still making their own insulin after 14 months with no immunosuppression. The stem-cell version, SC451, is expected to enter a Phase 1/2 trial; Sana aims to share data in 2027.",
-        "sv": "En patient i Uppsala producerar fortfarande eget insulin efter 14 månader utan immunhämning. Stamcellsversionen SC451 väntas gå in i en fas 1/2-studie; Sana siktar på att visa data 2027."
+        "en": "One patient in Uppsala still making their own insulin after 14 months with no immunosuppression. The FDA has now cleared a Phase 1/2 trial of the stem-cell version, SC451, in about 12 adults, and the first US site is open. No one is reported to have been treated in it yet; Sana aims to share first data in 2027.",
+        "sv": "En patient i Uppsala producerar fortfarande eget insulin efter 14 månader utan immunhämning. FDA har nu gett klartecken för en fas 1/2-studie av stamcellsversionen SC451 med omkring 12 vuxna, och den första kliniken i USA är öppen. Ingen uppges ha behandlats i studien än; Sana siktar på att visa de första resultaten 2027."
       },
-      "updated": "2026-11-05",
+      "updated": "2026-12-21",
+      "latest": {
+        "date": "2026-12-21",
+        "title": {
+          "en": "FDA clears the SC451 trial and the first site opens",
+          "sv": "FDA ger klartecken för studien av SC451 och första kliniken öppnar"
+        },
+        "source": "Sana",
+        "url": "https://investingnews.com/sana-biotechnology-announces-fda-clearance-of-investigational-new-drug-application-for-sc451-a-hypoimmune-pancreatic-islet-cell-therapy-activation-of-first-clinical-site-initiation-of-phase-1-2-study-/"
+      },
+      "more": {
+        "label": "Sana",
+        "url": "https://ir.sana.com/news-releases"
+      },
       "sources": [
+        { "label": "Sana press release", "url": "https://investingnews.com/sana-biotechnology-announces-fda-clearance-of-investigational-new-drug-application-for-sc451-a-hypoimmune-pancreatic-islet-cell-therapy-activation-of-first-clinical-site-initiation-of-phase-1-2-study-/" },
+        { "label": "SEC filing", "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm" },
         { "label": "Sana Q3 2026", "url": "https://www.globenewswire.com/news-release/2026/11/05/3397063/0/en/sana-biotechnology-reports-third-quarter-2026-financial-results-and-business-updates.html" }
       ]
     },
@@ -47,6 +62,19 @@
         "sv": "Fas 1/2-studie pågår med FDA Fast Track. Vertex planerar avgörande studier från 2027."
       },
       "updated": "2026-11-02",
+      "latest": {
+        "date": "2026-12-03",
+        "title": {
+          "en": "First patients dosed with VX-017",
+          "sv": "De första patienterna har fått VX-017"
+        },
+        "source": "JDCA",
+        "url": "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/vertexs-newest-t1d-cell-line-begins-dosing-trial-patients.html"
+      },
+      "more": {
+        "label": "Vertex",
+        "url": "https://news.vrtx.com/"
+      },
       "sources": [
         { "label": "Vertex Q3 2026", "url": "https://www.nasdaq.com/press-release/vertex-reports-third-quarter-2026-financial-results-2026-11-02" }
       ]
@@ -66,6 +94,19 @@
         "sv": "Nådde en avgörande studie och gjorde de flesta patienter insulinfria, men Vertex har flyttat fokus till VX-017. Ingen ansökan än."
       },
       "updated": "2026-11-02",
+      "latest": {
+        "date": "2026-11-02",
+        "title": {
+          "en": "Vertex shifts focus from zimislecel to VX-017",
+          "sv": "Vertex flyttar fokus från zimislecel till VX-017"
+        },
+        "source": "Vertex",
+        "url": "https://www.nasdaq.com/press-release/vertex-reports-third-quarter-2026-financial-results-2026-11-02"
+      },
+      "more": {
+        "label": "Vertex",
+        "url": "https://news.vrtx.com/"
+      },
       "sources": [
         { "label": "Vertex Q3 2026", "url": "https://www.nasdaq.com/press-release/vertex-reports-third-quarter-2026-financial-results-2026-11-02" }
       ]
@@ -81,11 +122,25 @@
         "sv": "Transplantation av donerade ö-celler med ett skonsammare avstötningsläkemedel (Eledon, University of Chicago)."
       },
       "status": {
-        "en": "12 of 12 participants off insulin injections about 10 months after transplant. Small study without a control group, and donor islets are scarce. In December 2026 Breakthrough T1D committed up to $20 million toward FDA approval.",
-        "sv": "12 av 12 deltagare slutade injicera insulin cirka 10 månader efter transplantationen. Liten studie utan kontrollgrupp, och donerade ö-celler är en bristvara. I december 2026 lovade Breakthrough T1D upp till 20 miljoner dollar för att nå ett FDA-godkännande."
+        "en": "12 of 12 participants off insulin injections about 10 months after transplant. Small study without a control group, and donor islets are scarce. The FDA has cleared a new trial meant to support approval, and in December 2026 Breakthrough T1D committed up to $20 million to it.",
+        "sv": "12 av 12 deltagare slutade injicera insulin cirka 10 månader efter transplantationen. Liten studie utan kontrollgrupp, och donerade ö-celler är en bristvara. FDA har gett klartecken för en ny studie som ska ligga till grund för ett godkännande, och i december 2026 lovade Breakthrough T1D upp till 20 miljoner dollar till den."
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
+      "latest": {
+        "date": "2026-12-18",
+        "title": {
+          "en": "Up to $20 million for a trial aimed at FDA approval",
+          "sv": "Upp till 20 miljoner dollar till en studie som siktar på FDA-godkännande"
+        },
+        "source": "Eledon",
+        "url": "https://ir.eledon.com/news-releases/news-release-details/eledon-pharmaceuticals-announces-20-million-funding-commitment"
+      },
+      "more": {
+        "label": "Eledon",
+        "url": "https://ir.eledon.com/news-and-events/press-releases"
+      },
       "sources": [
+        { "label": "Eledon", "url": "https://ir.eledon.com/news-releases/news-release-details/eledon-pharmaceuticals-announces-20-million-funding-commitment" },
         { "label": "Breakthrough T1D UK", "url": "https://breakthrought1d.org.uk/news/12-of-12-trial-participants-are-no-longer-injecting-insulin-thanks-to-new-immunosuppressive-drug-tegoprubart/" },
         { "label": "Investing.com (Eledon SEC filing)", "url": "https://www.investing.com/news/sec-filings/eledon-pharmaceuticals-enters-20-million-funding-agreement-with-breakthrough-t1d-93CH-5094806" }
       ]
@@ -105,6 +160,19 @@
         "sv": "Första personen har fått behandling i fas 1/2-studien RELIEVE, den första genterapin i kroppen som prövas för typ 1. Säkerhet är första frågan."
       },
       "updated": "2026-12-17",
+      "latest": {
+        "date": "2026-12-18",
+        "title": {
+          "en": "First patient dosed in the gene therapy study",
+          "sv": "Första patienten behandlad i genterapistudien"
+        },
+        "source": "Clinical Trials Arena",
+        "url": "https://clinicaltrialsarena.com/news/kriya-doses-first-patient-type-1-diabetes"
+      },
+      "more": {
+        "label": "Kriya",
+        "url": "https://www.kriyatx.com/news"
+      },
       "sources": [
         { "label": "Kriya", "url": "https://biospace.com/press-releases/kriya-announces-worlds-first-participant-dosed-with-in-vivo-gene-therapy-for-type-1-diabetes" }
       ]
@@ -124,6 +192,19 @@
         "sv": "Rekryteringen klar i den registreringsgrundande studien SAFEGUARD (177 personer, 5 till 40 år). Resultat väntas runt årsskiftet 2027/2028."
       },
       "updated": "2026-12-17",
+      "latest": {
+        "date": "2026-12-17",
+        "title": {
+          "en": "SAFEGUARD trial fully enrolled",
+          "sv": "Studien SAFEGUARD är fullrekryterad"
+        },
+        "source": "SAB BIO",
+        "url": "https://globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html"
+      },
+      "more": {
+        "label": "SAB BIO",
+        "url": "https://ir.sab.bio/news-events/press-releases"
+      },
       "sources": [
         { "label": "SAB BIO", "url": "https://globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html" }
       ]
@@ -139,16 +220,173 @@
         "sv": "Antikropp som bromsar immunangreppet. Fördröjer typ 1, botar den inte."
       },
       "status": {
-        "en": "Approved in the US to delay stage 3 in people at risk, and since June 2026 also for children aged 8 to 17 who were recently diagnosed.",
-        "sv": "Godkänd i USA för att skjuta upp stadium 3 hos personer i riskzonen, och sedan juni 2026 även för barn 8 till 17 år som nyligen fått diagnosen."
+        "en": "Approved in the US, the EU and Australia to delay stage 3 in people at risk. Since June 2026 the US has also approved it for children aged 8 to 17 who were recently diagnosed.",
+        "sv": "Godkänd i USA, EU och Australien för att skjuta upp stadium 3 hos personer i riskzonen. Sedan juni 2026 är den i USA även godkänd för barn 8 till 17 år som nyligen fått diagnosen."
       },
       "updated": "2026-06-12",
+      "latest": {
+        "date": "2026-12-15",
+        "title": {
+          "en": "New US guidance on using Tzield in newly diagnosed children",
+          "sv": "Nya amerikanska riktlinjer för Tzield till nydiagnostiserade barn"
+        },
+        "source": "Managed Healthcare Executive",
+        "url": "https://www.managedhealthcareexecutive.com/view/national-guidance-use-tzield-children-type-1-diabetes"
+      },
+      "more": {
+        "label": "Breakthrough T1D",
+        "url": "https://www.breakthrought1d.org/news-and-updates/"
+      },
       "sources": [
-        { "label": "FDA", "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3" }
+        { "label": "FDA", "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3" },
+        { "label": "Sanofi (EU)", "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2026/2026-01-12-06-00-00-3216525-en.pdf" },
+        { "label": "Breakthrough T1D Australia", "url": "https://breakthrought1d.org.au/news/tzield-approved-in-australia/" }
+      ]
+    },
+    {
+      "id": "orizuru-oztx410",
+      "name": "Orizuru OZTx-410",
+      "kind": "cure",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "Thin sheets of islet cells grown from donated stem cells, placed in the abdominal wall. Needs immunosuppression.",
+        "sv": "Tunna ark av ö-celler odlade från donerade stamceller som placeras i bukväggen. Kräver immunhämning."
+      },
+      "status": {
+        "en": "A first safety trial at Kyoto University Hospital has enrolled all 3 of its planned patients. No safety problems were reported a month after the first transplant, but we have not found any published results on insulin production. Orizuru is planning a follow-up trial.",
+        "sv": "En första säkerhetsstudie vid Kyotos universitetssjukhus har tagit in alla sina 3 planerade patienter. Inga säkerhetsproblem rapporterades en månad efter den första transplantationen, men vi har inte hittat några publicerade resultat om insulinproduktionen. Orizuru planerar en uppföljande studie."
+      },
+      "updated": "2026-02-05",
+      "latest": {
+        "date": "2026-02-05",
+        "title": {
+          "en": "Orizuru among five companies testing stem-cell islets in people",
+          "sv": "Orizuru är ett av fem företag som testar ö-celler från stamceller på människor"
+        },
+        "source": "JDCA",
+        "url": "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/an-overview-of-15-companies-developing-stem-cells-for-t1d.html"
+      },
+      "more": { "label": "Orizuru", "url": "https://orizuru-therapeutics.com/en/newsroom/" },
+      "sources": [
+        { "label": "Kyoto University (Japanese)", "url": "https://diabendonutri.kuhp.kyoto-u.ac.jp/news/365/" },
+        { "label": "Kyoto University, first patient", "url": "https://diabendonutri.kuhp.kyoto-u.ac.jp/contents/images/2025/04/iPIC_20250414_en_ver2.pdf" },
+        { "label": "JDCA", "url": "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/an-overview-of-15-companies-developing-stem-cells-for-t1d.html" }
+      ]
+    },
+    {
+      "id": "inceptr-arm",
+      "name": "INCEPTR arm islet transplant",
+      "kind": "cure",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "Donor islets placed under the skin of the upper arm instead of in the liver (Royal Adelaide Hospital, Australia). Needs immunosuppression.",
+        "sv": "Donerade ö-celler som placeras under huden på överarmen i stället för i levern (Royal Adelaide Hospital, Australien). Kräver immunhämning."
+      },
+      "status": {
+        "en": "Three people make some of their own insulin again and need less of it by injection, but all three still take insulin. They were already on anti-rejection drugs after kidney transplants. Very small, very early study.",
+        "sv": "Tre personer producerar åter en del eget insulin och behöver injicera mindre, men alla tre tar fortfarande insulin. De åt redan avstötningsläkemedel efter njurtransplantationer. Mycket liten och mycket tidig studie."
+      },
+      "updated": "2026-11-30",
+      "latest": {
+        "date": "2026-11-30",
+        "title": {
+          "en": "Arm transplant helps three people make insulin again",
+          "sv": "Transplantation i armen får tre personer att producera insulin igen"
+        },
+        "source": "Breakthrough T1D Australia",
+        "url": "https://breakthrought1d.org.au/news/arm-pancreas-islet-transplant-type-1-diabetes/"
+      },
+      "more": { "label": "Breakthrough T1D Australia", "url": "https://breakthrought1d.org.au/news/" },
+      "sources": [
+        { "label": "Breakthrough T1D Australia", "url": "https://breakthrought1d.org.au/news/arm-pancreas-islet-transplant-type-1-diabetes/" },
+        { "label": "12-month results (abstract)", "url": "https://www.endocrine-abstracts.org/ea/0110/ea0110oc8.3" }
+      ]
+    },
+    {
+      "id": "baricitinib",
+      "name": "Baricitinib (Eli Lilly)",
+      "kind": "delay",
+      "stage": 2,
+      "state": "active",
+      "approach": {
+        "en": "A daily pill, already used for rheumatoid arthritis, that calms the immune attack on beta cells.",
+        "sv": "En daglig tablett, som redan används mot ledgångsreumatism, som dämpar immunförsvarets angrepp på betacellerna."
+      },
+      "status": {
+        "en": "Two Phase 3 trials are enrolling people aged 1 to 35: one aims to delay type 1 in people at high risk (150 people, until 2031), the other to preserve insulin production after diagnosis (300 people, until 2028). In an earlier trial the benefit faded after people stopped taking the pill.",
+        "sv": "Två fas 3-studier rekryterar personer mellan 1 och 35 år: den ena ska fördröja typ 1 hos personer med hög risk (150 personer, till 2031), den andra bevara insulinproduktionen efter diagnos (300 personer, till 2028). I en tidigare studie avtog effekten när deltagarna slutade ta tabletten."
+      },
+      "updated": "2026-09-03",
+      "latest": {
+        "date": "2026-09-03",
+        "title": {
+          "en": "Benefit fades once people stop taking baricitinib",
+          "sv": "Effekten avtar när man slutar ta baricitinib"
+        },
+        "source": "Breakthrough T1D Australia",
+        "url": "https://breakthrought1d.org.au/news/baricitinib-type-1-diabetes-bandit-trial-results/"
+      },
+      "more": { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/" },
+      "sources": [
+        { "label": "Lilly, delay trial", "url": "https://trials.lilly.com/en-US/trial/662883" },
+        { "label": "Lilly, preserve trial", "url": "https://trials.lilly.com/en-US/trial/662877" },
+        { "label": "Breakthrough T1D Australia", "url": "https://breakthrought1d.org.au/news/baricitinib-type-1-diabetes-bandit-trial-results/" }
       ]
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-21",
+      "tag": "milestone",
+      "track": "sana-hypoimmune",
+      "title": {
+        "en": "FDA clears Sana's trial of stem-cell islets without immunosuppression",
+        "sv": "FDA ger klartecken för Sanas studie av ö-celler från stamceller utan immunhämning"
+      },
+      "body": {
+        "en": "Sana can start its Phase 1/2 trial of SC451, lab-grown islet cells edited to hide from the immune system. It plans to include about 12 adults aged 18 to 65, and the first US site is open. This is permission to test, not a result: so far the evidence is one patient in Uppsala who got a related donor-cell version. Sana aims to share first data in 2027.",
+        "sv": "Sana får starta sin fas 1/2-studie av SC451, labbodlade ö-celler som redigerats för att gömma sig för immunförsvaret. Omkring 12 vuxna mellan 18 och 65 år ska ingå, och den första kliniken i USA är öppen. Det är ett tillstånd att testa, inte ett resultat: hittills bygger beläggen på en patient i Uppsala som fick en besläktad version med donerade celler. Sana siktar på att visa de första resultaten 2027."
+      },
+      "sources": [
+        { "label": "Sana press release", "url": "https://investingnews.com/sana-biotechnology-announces-fda-clearance-of-investigational-new-drug-application-for-sc451-a-hypoimmune-pancreatic-islet-cell-therapy-activation-of-first-clinical-site-initiation-of-phase-1-2-study-/" },
+        { "label": "SEC filing", "url": "https://www.sec.gov/Archives/edgar/data/1770121/000119312526504334/sana-20261221.htm" }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "tag": "progress",
+      "track": "inceptr-arm",
+      "title": {
+        "en": "Three people make some insulin again after islet transplants in the arm",
+        "sv": "Tre personer producerar åter en del insulin efter ö-cellstransplantation i armen"
+      },
+      "body": {
+        "en": "In Adelaide, donor islets were placed under the skin of the upper arm, an easier place to reach than the liver. All three participants make some insulin again and need less by injection, but none is insulin-free, and all were already on anti-rejection drugs after kidney transplants. One had an arm infection that cleared with antibiotics.",
+        "sv": "I Adelaide placerades donerade ö-celler under huden på överarmen, som är lättare att komma åt än levern. Alla tre deltagarna producerar åter en del insulin och behöver injicera mindre, men ingen är insulinfri och alla åt redan avstötningsläkemedel efter njurtransplantationer. En fick en infektion i armen som läkte med antibiotika."
+      },
+      "sources": [
+        { "label": "Breakthrough T1D Australia", "url": "https://breakthrought1d.org.au/news/arm-pancreas-islet-transplant-type-1-diabetes/" },
+        { "label": "12-month results (abstract)", "url": "https://www.endocrine-abstracts.org/ea/0110/ea0110oc8.3" }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "tag": "setback",
+      "track": "baricitinib",
+      "title": {
+        "en": "Baricitinib's benefit fades after people stop taking it",
+        "sv": "Effekten av baricitinib avtar när man slutar ta det"
+      },
+      "body": {
+        "en": "Follow-up of the Australian BANDIT trial shows that people who had taken the daily pill still made more insulin than the placebo group 24 weeks after stopping, but not after 48 weeks. The researchers think it would probably need to be taken continuously. Two larger Phase 3 trials by Eli Lilly are enrolling.",
+        "sv": "Uppföljningen av den australiska studien BANDIT visar att de som tagit den dagliga tabletten fortfarande producerade mer insulin än placebogruppen 24 veckor efter att de slutat, men inte efter 48 veckor. Forskarna tror att den troligen måste tas löpande. Två större fas 3-studier från Eli Lilly rekryterar nu deltagare."
+      },
+      "sources": [
+        { "label": "Breakthrough T1D Australia", "url": "https://breakthrought1d.org.au/news/baricitinib-type-1-diabetes-bandit-trial-results/" }
+      ]
+    },
     {
       "date": "2026-12-17",
       "tag": "progress",
