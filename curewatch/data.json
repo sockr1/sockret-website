@@ -305,6 +305,38 @@
       ]
     },
     {
+      "id": "otsuka-opf310",
+      "name": "Otsuka OPF-310",
+      "kind": "cure",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "Pig islet cells inside a protective capsule that shields them from the immune system, so the aim is to need no immunosuppression. Placed in the abdomen.",
+        "sv": "Ö-celler från gris inuti en skyddande kapsel som skärmar av dem från immunförsvaret. Målet är att klara sig utan immunhämning. Placeras i buken."
+      },
+      "status": {
+        "en": "A Phase 1/2 trial in Chicago is recruiting, with a target of 13 adults who have severe low blood sugar despite an automated insulin system. Three had joined by February 2026, and it is due to finish in June 2027. The first patient says their insulin dose fell by almost half in six months, but they still need insulin and no official results have been published.",
+        "sv": "En fas 1/2-studie i Chicago rekryterar, med målet 13 vuxna som får svåra insulinkänningar trots automatiserad insulintillförsel. Tre hade gått med i februari 2026, och studien ska vara klar i juni 2027. Den första patienten säger att insulindosen nästan halverades på sex månader, men behöver fortfarande insulin, och inga officiella resultat har publicerats."
+      },
+      "updated": "2026-08-21",
+      "latest": {
+        "date": "2026-08-20",
+        "title": {
+          "en": "OPF-310 among ten projects that could lead to a practical cure",
+          "sv": "OPF-310 är ett av tio projekt som kan leda till ett praktiskt botemedel"
+        },
+        "source": "JDCA",
+        "url": "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/10-t1d-projects-with-practical-cure-potential.html"
+      },
+      "more": { "label": "JDCA", "url": "https://www.thejdca.org/publications/" },
+      "sources": [
+        { "label": "Trial registry copy (NCT06575426)", "url": "https://www.allclinicaltrials.com/study/NCT06575426" },
+        { "label": "Diabetech interview", "url": "https://www.diabetech.info/p/an-islet-cell-transplant-without-immunospression-shows-promise-we-spoke-with-patient-1" },
+        { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/spotlight-on-opf-310-a-porcine-derived-cell-therapy-in-clinical-trials/" },
+        { "label": "JDCA", "url": "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/10-t1d-projects-with-practical-cure-potential.html" }
+      ]
+    },
+    {
       "id": "baricitinib",
       "name": "Baricitinib (Eli Lilly)",
       "kind": "delay",
@@ -492,6 +524,22 @@
       },
       "sources": [
         { "label": "Sana press release", "url": "https://www.globenewswire.com/news-release/2026/03/13/3255502/0/en/Sana-Biotechnology-Announces-Continued-Positive-Clinical-Results-Through-14-Months-from-Type-1-Diabetes-Study-of-Islet-Cell-Transplantation-Without-Immunosuppression.html" }
+      ]
+    },
+    {
+      "date": "2026-02-23",
+      "tag": "progress",
+      "track": "otsuka-opf310",
+      "title": {
+        "en": "First patient in Otsuka's pig islet trial reports needing less insulin",
+        "sv": "Första patienten i Otsukas studie med ö-celler från gris uppger sig behöva mindre insulin"
+      },
+      "body": {
+        "en": "The first patient in Otsuka's OPF-310 trial told Diabetech that their daily insulin fell from about 45 to 25 units six months after the transplant, without immune-suppressing drugs. This is one person's own account, not published trial data, and they still take insulin. Earlier attempts with pig islets had mixed results.",
+        "sv": "Den första patienten i Otsukas studie av OPF-310 berättade för Diabetech att den dagliga insulindosen sjunkit från omkring 45 till 25 enheter sex månader efter transplantationen, utan immunhämmande läkemedel. Det är en persons egen berättelse, inte publicerade studiedata, och personen tar fortfarande insulin. Tidigare försök med ö-celler från gris gav blandade resultat."
+      },
+      "sources": [
+        { "label": "Diabetech interview", "url": "https://www.diabetech.info/p/an-islet-cell-transplant-without-immunospression-shows-promise-we-spoke-with-patient-1" }
       ]
     }
   ]
