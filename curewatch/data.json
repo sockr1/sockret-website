@@ -2,8 +2,8 @@
   "lastUpdated": "2026-12-21",
   "verdict": {
     "answer": "no",
-    "en": "Several approaches have made people insulin-free in trials, but every one of them is still experimental, and most still need lifelong immune-suppressing drugs.",
-    "sv": "Flera metoder har gjort människor insulinfria i studier, men alla är fortfarande experimentella, och de flesta kräver fortfarande livslånga immunhämmande läkemedel."
+    "en": "Several approaches have made some people insulin-free, but none is a proven cure. Almost all are still experimental, and most need lifelong immune-suppressing drugs.",
+    "sv": "Flera metoder har gjort vissa människor insulinfria, men ingen är ett bevisat botemedel. Nästan alla är fortfarande experimentella, och de flesta kräver livslång behandling med immunhämmande läkemedel."
   },
   "stages": [
     { "en": "Lab", "sv": "Labb" },
@@ -146,6 +146,37 @@
       ]
     },
     {
+      "id": "lantidra",
+      "name": "Lantidra (donislecel)",
+      "kind": "treatment",
+      "stage": 4,
+      "state": "active",
+      "approach": {
+        "en": "Donor islet cells infused into the liver, for adults with repeated severe low blood sugar. Needs lifelong immunosuppression.",
+        "sv": "Donerade ö-celler som förs in i levern, för vuxna med upprepade svåra insulinkänningar. Kräver livslång immunhämning."
+      },
+      "status": {
+        "en": "Approved in the US since 2023, but not a cure for most people. In trials without a control group, 21 of 30 people went at least a year without insulin and 5 never got off it. Most had serious side effects from the procedure or the immune-suppressing drugs, donor islets are scarce, and the maker's website lists only one hospital, in Chicago.",
+        "sv": "Godkänd i USA sedan 2023, men inget botemedel för de flesta. I studier utan kontrollgrupp klarade sig 21 av 30 personer utan insulin i minst ett år, medan 5 aldrig blev fria från det. De flesta fick allvarliga biverkningar av ingreppet eller de immunhämmande läkemedlen, donerade ö-celler är en bristvara och tillverkarens webbplats anger bara ett sjukhus, i Chicago."
+      },
+      "updated": "2026-09-23",
+      "latest": {
+        "date": "2026-09-23",
+        "title": {
+          "en": "US asks whether donor islets should be regulated like organs",
+          "sv": "USA frågar om donerade ö-celler ska regleras som organ"
+        },
+        "source": "AABB",
+        "url": "https://www.aabb.org/news-resources/news/article/2026/09/23/hhs-seeks-input-on-regulating-deceased-donor-islet-cell-therapies"
+      },
+      "more": { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/" },
+      "sources": [
+        { "label": "FDA", "url": "https://fda.gov/news-events/press-announcements/fda-approves-first-cellular-therapy-treat-patients-type-1-diabetes" },
+        { "label": "Lantidra", "url": "https://www.lantidra.com" },
+        { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/cell-therapies-in-clinical-trials/" }
+      ]
+    },
+    {
       "id": "kriya-288",
       "name": "Kriya KRIYA.288",
       "kind": "treatment",
@@ -175,6 +206,37 @@
       },
       "sources": [
         { "label": "Kriya", "url": "https://biospace.com/press-releases/kriya-announces-worlds-first-participant-dosed-with-in-vivo-gene-therapy-for-type-1-diabetes" }
+      ]
+    },
+    {
+      "id": "bcg-vaccine",
+      "name": "BCG vaccine (Mass General)",
+      "kind": "treatment",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "Repeated doses of an old tuberculosis vaccine, meant to change how the immune system and the body handle sugar.",
+        "sv": "Upprepade doser av ett gammalt vaccin mot tuberkulos, som ska förändra hur immunförsvaret och kroppen hanterar socker."
+      },
+      "status": {
+        "en": "In a Phase 2 trial of 58 adults who had lived with type 1 for years, long-term blood sugar (HbA1c) improved modestly with the vaccine but not with placebo. It did not bring back the body's own insulin production, and no one came off insulin. The full results have not been peer-reviewed yet. A trial in children is fully enrolled.",
+        "sv": "I en fas 2-studie med 58 vuxna som haft typ 1 i flera år förbättrades långtidssockret (HbA1c) något med vaccinet men inte med placebo. Den egna insulinproduktionen kom inte tillbaka och ingen slutade med insulin. De fullständiga resultaten har ännu inte granskats av oberoende forskare. En studie på barn är fullrekryterad."
+      },
+      "updated": "2026-10-14",
+      "latest": {
+        "date": "2026-10-14",
+        "title": {
+          "en": "Full results of the Phase 2 BCG trial posted",
+          "sv": "Fullständiga resultat från fas 2-studien av BCG publicerade"
+        },
+        "source": "medRxiv",
+        "url": "https://www.medrxiv.org/content/10.64898/2026.10.09.26365133v2"
+      },
+      "more": { "label": "Faustman Lab", "url": "https://faustmanlab.org/news/" },
+      "sources": [
+        { "label": "medRxiv preprint", "url": "https://www.medrxiv.org/content/10.64898/2026.10.09.26365133v2" },
+        { "label": "JDCA, ADA 2026", "url": "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/t1d-news-from-adas-86th-scientific-sessions.html" },
+        { "label": "Faustman Lab", "url": "https://faustmanlab.org/clinical-trials/" }
       ]
     },
     {
@@ -337,6 +399,99 @@
       ]
     },
     {
+      "id": "encellin",
+      "name": "Encellin implant",
+      "kind": "cure",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "A thin implant under the skin that holds donor islets and is meant to shield them from the immune system, so the aim is to need no immunosuppression.",
+        "sv": "Ett tunt implantat under huden med donerade ö-celler som ska skyddas mot immunförsvaret. Målet är att klara sig utan immunhämning."
+      },
+      "status": {
+        "en": "A first safety trial in seven adults is fully enrolled. The company says the implant healed in without scar tissue in all seven, but the trial was not designed to show whether it lowers the need for insulin. A new Phase 1 trial is planned in Canada.",
+        "sv": "En första säkerhetsstudie med sju vuxna är fullrekryterad. Företaget uppger att implantatet läkte in utan ärrvävnad hos alla sju, men studien var inte utformad för att visa om insulinbehovet minskar. En ny fas 1-studie planeras i Kanada."
+      },
+      "updated": "2026-09-22",
+      "latest": {
+        "date": "2026-09-22",
+        "title": {
+          "en": "Breakthrough T1D backs Encellin's next trial with $2.5 million",
+          "sv": "Breakthrough T1D stöder Encellins nästa studie med 2,5 miljoner dollar"
+        },
+        "source": "Encellin",
+        "url": "https://www.financialcontent.com/article/bizwire-2026-9-22-encellin-partners-with-breakthrough-t1d-to-advance-immune-protected-cell-therapy-for-type-1-diabetes"
+      },
+      "more": { "label": "Encellin", "url": "https://www.encellin.com/blog" },
+      "sources": [
+        { "label": "Encellin, July 2026", "url": "https://www.isscr.org/isscr-news/encellin-announces-new-phase-1-clinical-progress-at-isscr-2026-showing-early-evidence-of-non-fibrotic-engraftment-of-cell-therapy-implant-for-type-1-diabetes" },
+        { "label": "Encellin, September 2026", "url": "https://www.financialcontent.com/article/bizwire-2026-9-22-encellin-partners-with-breakthrough-t1d-to-advance-immune-protected-cell-therapy-for-type-1-diabetes" }
+      ]
+    },
+    {
+      "id": "sernova-cell-pouch",
+      "name": "Sernova Cell Pouch",
+      "kind": "cure",
+      "stage": 1,
+      "state": "active",
+      "approach": {
+        "en": "A small pouch under the skin that grows its own blood vessels before donor islets are placed inside. Needs immunosuppression.",
+        "sv": "En liten ficka under huden där blodkärl får växa in innan donerade ö-celler placeras i den. Kräver immunhämning."
+      },
+      "status": {
+        "en": "Sernova says 8 of 12 people in a small Phase 1/2 trial had come off insulin by May 2025. All six in the first group had also received islets through the liver vein, the usual method, so it is unclear how much the pouch did on its own. Sernova says the trial is complete and is merging with Seraxis.",
+        "sv": "Enligt Sernova hade 8 av 12 personer i en liten fas 1/2-studie slutat med insulin i maj 2025. Alla sex i den första gruppen hade också fått ö-celler via levervenen, den vanliga metoden, så det är oklart hur mycket fickan bidrog med på egen hand. Sernova uppger att studien är klar och håller på att gå samman med Seraxis."
+      },
+      "updated": "2026-11-30",
+      "latest": {
+        "date": "2026-11-30",
+        "title": {
+          "en": "Sernova and Seraxis move ahead with their merger",
+          "sv": "Sernova och Seraxis går vidare med sammanslagningen"
+        },
+        "source": "Sernova",
+        "url": "https://sernova.com/press_releases/sernova-and-seraxis-provide-update-on-merger-to-form-betanova-biotherapeutics/"
+      },
+      "more": { "label": "Sernova", "url": "https://sernova.com/investors/news/" },
+      "sources": [
+        { "label": "Sernova, May 2025", "url": "https://sernova.com/press_releases/sernova-biotherapeutics-provides-positive-interim-data-from-ongoing-phase-1-2-clinical-trial-of-cell-pouch-bio-hybrid-organ-in-patients-living-with-type-1-diabetes/" },
+        { "label": "Sernova, first group", "url": "https://sernova.com/press_releases/sernova-announces-new-positive-data-from-phase-i-ii-trial-regarding-islet-survival-and-function/" },
+        { "label": "Sernova presentation (PDF)", "url": "https://sernova.com/wp-content/uploads/2024/12/Sernova_Corporate_Presenation_4Q_2026.pdf" },
+        { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/cell-therapies-in-clinical-trials/" }
+      ]
+    },
+    {
+      "id": "seraxis-sr02",
+      "name": "Seraxis SR-02",
+      "kind": "cure",
+      "stage": 0,
+      "state": "active",
+      "approach": {
+        "en": "Stem-cell grown islet cells. Needs immunosuppression; a gene-edited version meant to avoid it, SR-03, is still in the lab.",
+        "sv": "Ö-celler odlade från stamceller. Kräver immunhämning; en genredigerad version som ska klara sig utan, SR-03, är fortfarande på labbstadiet."
+      },
+      "status": {
+        "en": "The FDA has cleared a Phase 1/2 trial, but no one has been treated in it yet. Seraxis expects to treat the first patient in early 2027 and to share first data by mid-2027.",
+        "sv": "FDA har gett klartecken för en fas 1/2-studie, men ingen har behandlats i den än. Seraxis räknar med att behandla den första patienten i början av 2027 och visa de första resultaten senast i mitten av 2027."
+      },
+      "updated": "2026-11-30",
+      "latest": {
+        "date": "2026-11-30",
+        "title": {
+          "en": "First SR-02 patient expected in early 2027",
+          "sv": "Första patienten väntas få SR-02 i början av 2027"
+        },
+        "source": "Sernova and Seraxis",
+        "url": "https://sernova.com/press_releases/sernova-and-seraxis-provide-update-on-merger-to-form-betanova-biotherapeutics/"
+      },
+      "more": { "label": "Sernova", "url": "https://sernova.com/investors/news/" },
+      "sources": [
+        { "label": "Sernova and Seraxis, November 2026", "url": "https://sernova.com/press_releases/sernova-and-seraxis-provide-update-on-merger-to-form-betanova-biotherapeutics/" },
+        { "label": "JDCA", "url": "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/sernova-and-seraxis-merge-for-a-type-1-diabetes-cure.html" },
+        { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/cell-therapies-in-clinical-trials/" }
+      ]
+    },
+    {
       "id": "baricitinib",
       "name": "Baricitinib (Eli Lilly)",
       "kind": "delay",
@@ -401,6 +556,22 @@
       "sources": [
         { "label": "Breakthrough T1D Australia", "url": "https://breakthrought1d.org.au/news/arm-pancreas-islet-transplant-type-1-diabetes/" },
         { "label": "12-month results (abstract)", "url": "https://www.endocrine-abstracts.org/ea/0110/ea0110oc8.3" }
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "tag": "progress",
+      "track": "bcg-vaccine",
+      "title": {
+        "en": "BCG vaccine modestly lowers blood sugar, but does not restore insulin",
+        "sv": "BCG-vaccin sänker blodsockret något men återställer inte insulinproduktionen"
+      },
+      "body": {
+        "en": "Mass General researchers posted full results of their trial in 58 adults with long-standing type 1. After five years, HbA1c had fallen by about 7% from where it started in the vaccine group, with no significant change with placebo. The body's own insulin production did not recover. It is one small trial at one hospital, and the paper has not been peer-reviewed.",
+        "sv": "Forskare vid Mass General har publicerat de fullständiga resultaten från sin studie med 58 vuxna som haft typ 1 länge. Efter fem år hade HbA1c sjunkit med omkring 7 % från utgångsvärdet i vaccingruppen, utan någon säkerställd förändring med placebo. Den egna insulinproduktionen återhämtade sig inte. Det är en liten studie vid ett enda sjukhus och artikeln har inte granskats av oberoende forskare."
+      },
+      "sources": [
+        { "label": "medRxiv preprint", "url": "https://www.medrxiv.org/content/10.64898/2026.10.09.26365133v2" }
       ]
     },
     {
@@ -485,6 +656,22 @@
       },
       "sources": [
         { "label": "Vertex Q3 2026", "url": "https://www.nasdaq.com/press-release/vertex-reports-third-quarter-2026-financial-results-2026-11-02" }
+      ]
+    },
+    {
+      "date": "2026-07-08",
+      "tag": "progress",
+      "track": "encellin",
+      "title": {
+        "en": "Encellin reports its islet implant healed in without scarring in seven people",
+        "sv": "Encellin uppger att deras implantat med ö-celler läkte in utan ärrvävnad hos sju personer"
+      },
+      "body": {
+        "en": "Scar tissue has choked earlier implants of this kind. Encellin says its implant avoided that in all seven people in its first trial. This is a company report from a safety trial that was not designed to show whether people need less insulin.",
+        "sv": "Ärrvävnad har strypt tidigare implantat av det här slaget. Encellin uppger att deras implantat undvek det hos alla sju i den första studien. Uppgiften kommer från företaget, och säkerhetsstudien var inte utformad för att visa om deltagarna behöver mindre insulin."
+      },
+      "sources": [
+        { "label": "Encellin, via ISSCR", "url": "https://www.isscr.org/isscr-news/encellin-announces-new-phase-1-clinical-progress-at-isscr-2026-showing-early-evidence-of-non-fibrotic-engraftment-of-cell-therapy-implant-for-type-1-diabetes" }
       ]
     },
     {
