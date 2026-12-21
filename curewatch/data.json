@@ -122,15 +122,15 @@
         "sv": "Transplantation av donerade ö-celler med ett skonsammare avstötningsläkemedel (Eledon, University of Chicago)."
       },
       "status": {
-        "en": "12 of 12 participants off insulin injections about 10 months after transplant. Small study without a control group, and donor islets are scarce. The FDA has cleared a new trial meant to support approval, and in December 2026 Breakthrough T1D committed up to $20 million to it.",
-        "sv": "12 av 12 deltagare slutade injicera insulin cirka 10 månader efter transplantationen. Liten studie utan kontrollgrupp, och donerade ö-celler är en bristvara. FDA har gett klartecken för en ny studie som ska ligga till grund för ett godkännande, och i december 2026 lovade Breakthrough T1D upp till 20 miljoner dollar till den."
+        "en": "12 of 12 participants off insulin injections about 10 months after transplant. Small study without a control group, and donor islets are scarce. The FDA has cleared a new trial meant to support approval, but it has not started yet. In December 2026 Breakthrough T1D committed up to $20 million to the programme, tied to milestones.",
+        "sv": "12 av 12 deltagare slutade injicera insulin cirka 10 månader efter transplantationen. Liten studie utan kontrollgrupp, och donerade ö-celler är en bristvara. FDA har gett klartecken för en ny studie som ska ligga till grund för ett godkännande, men den har inte startat än. I december 2026 lovade Breakthrough T1D upp till 20 miljoner dollar till programmet, kopplat till delmål."
       },
       "updated": "2026-12-18",
       "latest": {
         "date": "2026-12-18",
         "title": {
-          "en": "Up to $20 million for a trial aimed at FDA approval",
-          "sv": "Upp till 20 miljoner dollar till en studie som siktar på FDA-godkännande"
+          "en": "Up to $20 million for tegoprubart in islet transplants",
+          "sv": "Upp till 20 miljoner dollar till tegoprubart vid ö-cellstransplantation"
         },
         "source": "Eledon",
         "url": "https://ir.eledon.com/news-releases/news-release-details/eledon-pharmaceuticals-announces-20-million-funding-commitment"
@@ -220,8 +220,8 @@
         "sv": "Antikropp som bromsar immunangreppet. Fördröjer typ 1, botar den inte."
       },
       "status": {
-        "en": "Approved in the US, the EU and Australia to delay stage 3 in people at risk. Since June 2026 the US has also approved it for children aged 8 to 17 who were recently diagnosed.",
-        "sv": "Godkänd i USA, EU och Australien för att skjuta upp stadium 3 hos personer i riskzonen. Sedan juni 2026 är den i USA även godkänd för barn 8 till 17 år som nyligen fått diagnosen."
+        "en": "Approved in the US, the EU and Australia to delay stage 3 in people at risk. In June 2026 the US also gave it accelerated approval for children aged 8 to 17 who were recently diagnosed; a study to confirm the benefit is still under way.",
+        "sv": "Godkänd i USA, EU och Australien för att skjuta upp stadium 3 hos personer i riskzonen. I juni 2026 fick den i USA även ett påskyndat godkännande för barn 8 till 17 år som nyligen fått diagnosen; en studie som ska bekräfta nyttan pågår fortfarande."
       },
       "updated": "2026-06-12",
       "latest": {
@@ -254,8 +254,8 @@
         "sv": "Tunna ark av ö-celler odlade från donerade stamceller som placeras i bukväggen. Kräver immunhämning."
       },
       "status": {
-        "en": "A first safety trial at Kyoto University Hospital has enrolled all 3 of its planned patients. No safety problems were reported a month after the first transplant, but we have not found any published results on insulin production. Orizuru is planning a follow-up trial.",
-        "sv": "En första säkerhetsstudie vid Kyotos universitetssjukhus har tagit in alla sina 3 planerade patienter. Inga säkerhetsproblem rapporterades en månad efter den första transplantationen, men vi har inte hittat några publicerade resultat om insulinproduktionen. Orizuru planerar en uppföljande studie."
+        "en": "A first safety trial at Kyoto University Hospital has enrolled all 3 of its planned patients. No major safety problems were reported a month after the first transplant, but we have not found any published results on insulin production. Orizuru is planning a follow-up trial.",
+        "sv": "En första säkerhetsstudie vid Kyotos universitetssjukhus har tagit in alla sina 3 planerade patienter. Inga allvarliga säkerhetsproblem rapporterades en månad efter den första transplantationen, men vi har inte hittat några publicerade resultat om insulinproduktionen. Orizuru planerar en uppföljande studie."
       },
       "updated": "2026-02-05",
       "latest": {
@@ -285,8 +285,8 @@
         "sv": "Donerade ö-celler som placeras under huden på överarmen i stället för i levern (Royal Adelaide Hospital, Australien). Kräver immunhämning."
       },
       "status": {
-        "en": "Three people make some of their own insulin again and need less of it by injection, but all three still take insulin. They were already on anti-rejection drugs after kidney transplants. Very small, very early study.",
-        "sv": "Tre personer producerar åter en del eget insulin och behöver injicera mindre, men alla tre tar fortfarande insulin. De åt redan avstötningsläkemedel efter njurtransplantationer. Mycket liten och mycket tidig studie."
+        "en": "All three participants made some insulin after the transplant and needed less by injection a year later, but all still needed insulin. At 3 months insulin production could be measured in two of them; one still makes some after more than 3 years. They were already on anti-rejection drugs after kidney transplants. Very small, very early study.",
+        "sv": "Alla tre deltagarna producerade en del insulin efter transplantationen och behövde injicera mindre ett år senare, men alla behövde fortfarande insulin. Efter 3 månader gick insulinproduktionen att mäta hos två av dem; en producerar fortfarande lite efter mer än 3 år. De åt redan avstötningsläkemedel efter njurtransplantationer. Mycket liten och mycket tidig studie."
       },
       "updated": "2026-11-30",
       "latest": {
@@ -359,12 +359,12 @@
       "tag": "progress",
       "track": "inceptr-arm",
       "title": {
-        "en": "Three people make some insulin again after islet transplants in the arm",
-        "sv": "Tre personer producerar åter en del insulin efter ö-cellstransplantation i armen"
+        "en": "Three people made some insulin again after islet transplants in the arm",
+        "sv": "Tre personer producerade åter en del insulin efter ö-cellstransplantation i armen"
       },
       "body": {
-        "en": "In Adelaide, donor islets were placed under the skin of the upper arm, an easier place to reach than the liver. All three participants make some insulin again and need less by injection, but none is insulin-free, and all were already on anti-rejection drugs after kidney transplants. One had an arm infection that cleared with antibiotics.",
-        "sv": "I Adelaide placerades donerade ö-celler under huden på överarmen, som är lättare att komma åt än levern. Alla tre deltagarna producerar åter en del insulin och behöver injicera mindre, men ingen är insulinfri och alla åt redan avstötningsläkemedel efter njurtransplantationer. En fick en infektion i armen som läkte med antibiotika."
+        "en": "In Adelaide, donor islets were placed under the skin of the upper arm, an easier place to reach than the liver. All three participants made some insulin after the transplant and needed less by injection a year later, but none became insulin-free, and all were already on anti-rejection drugs after kidney transplants. At 3 months insulin production could be measured in two of the three. One had an arm infection before the islets were put in; it cleared with antibiotics.",
+        "sv": "I Adelaide placerades donerade ö-celler under huden på överarmen, som är lättare att komma åt än levern. Alla tre deltagarna producerade en del insulin efter transplantationen och behövde injicera mindre ett år senare, men ingen blev insulinfri och alla åt redan avstötningsläkemedel efter njurtransplantationer. Efter 3 månader gick insulinproduktionen att mäta hos två av de tre. En fick en infektion i armen innan ö-cellerna sattes in; den läkte med antibiotika."
       },
       "sources": [
         { "label": "Breakthrough T1D Australia", "url": "https://breakthrought1d.org.au/news/arm-pancreas-islet-transplant-type-1-diabetes/" },
