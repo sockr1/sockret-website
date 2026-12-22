@@ -67,6 +67,8 @@ function checkData(data) {
   }
   oneOf('verdict answer', data.verdict?.answer, ['yes', 'no']);
   both('verdict', data.verdict);
+  if (!Array.isArray(data.verdict?.no) || !data.verdict.no.length) bad('verdict no', 'list is empty');
+  else data.verdict.no.forEach((line, i) => both(`verdict no ${i + 1}`, line));
   (data.stages || []).forEach((s, i) => both(`stage ${i}`, s));
 
   const ids = new Set();
@@ -186,6 +188,14 @@ async function checkPage(data) {
         const junk = seen.text.match(/undefined|Invalid Date|\[object Object\]|\bNaN\b/);
         if (junk) problems.push(`${where}: shows "${junk[0]}"`);
         if (seen.overflow > 0) problems.push(`${where}: scrolls sideways by ${seen.overflow}px`);
+        // A visit shows one random "no" line, so try them all.
+        const wide = await page.evaluate(() => DATA.verdict.answer === 'yes' ? [] : DATA.verdict.no.filter((_, i) => {
+          noLine = i;
+          render();
+          const a = document.getElementById('answer');
+          return a.scrollWidth > a.clientWidth;
+        }).map(t));
+        for (const line of wide) problems.push(`${where}: verdict "${line}" is too wide`);
         await page.close();
       }
     }

@@ -2,6 +2,28 @@
   "lastUpdated": "2026-12-21",
   "verdict": {
     "answer": "no",
+    "no": [
+      { "en": "Not yet", "sv": "Inte än" },
+      { "en": "Not yet, in 5 years maybe", "sv": "Inte än, om 5 år kanske" },
+      { "en": "No", "sv": "Nej" },
+      { "en": "Still no", "sv": "Fortfarande nej" },
+      { "en": "Nope", "sv": "Nix" },
+      { "en": "Not today", "sv": "Inte idag" },
+      { "en": "Sadly, no", "sv": "Tyvärr inte" },
+      { "en": "Not this week either", "sv": "Inte den här veckan heller" },
+      { "en": "Closer, but no", "sv": "Närmare, men nej" },
+      { "en": "Ask again on Monday", "sv": "Fråga igen på måndag" },
+      { "en": "Five years away, as always", "sv": "Fem år kvar, som alltid" },
+      { "en": "Soon. They always say soon", "sv": "Snart. Det säger de alltid" },
+      { "en": "Only if you're a mouse", "sv": "Bara om du är en mus" },
+      { "en": "No, and cinnamon doesn't count", "sv": "Nej, och kanel räknas inte" },
+      { "en": "No, whatever Facebook says", "sv": "Nej, vad Facebook än säger" },
+      { "en": "No, still in beta", "sv": "Nej, fortfarande i beta" },
+      { "en": "No, it's in another castle", "sv": "Nej, det är i ett annat slott" },
+      { "en": "No. We checked twice", "sv": "Nej. Vi kollade två gånger" },
+      { "en": "No, but not for lack of trying", "sv": "Nej, men inte för att ingen försöker" },
+      { "en": "No, but we keep looking", "sv": "Nej, men vi fortsätter leta" }
+    ],
     "en": "Several approaches have made some people insulin-free, but none is a proven cure. Almost all are still experimental, and most need lifelong immune-suppressing drugs.",
     "sv": "Flera metoder har gjort vissa människor insulinfria, men ingen är ett bevisat botemedel. Nästan alla är fortfarande experimentella, och de flesta kräver livslång behandling med immunhämmande läkemedel."
   },
