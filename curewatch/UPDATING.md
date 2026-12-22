@@ -36,6 +36,7 @@ Nothing is published until the PR is merged.
      A new track needs `latest` and `more` too.
      `kind` is `cure`, `treatment` (new way to manage, not a cure) or `delay`.
    - Set `lastUpdated` to the run date. Change `verdict` only if something is actually approved as a cure.
+     Its `no` list holds the headline answers; each visit shows a random one. The owner picks those lines, so leave them alone.
 5. Tone: plain, calm, no hype. Say the size and limits of a study (one patient, no control group,
    mice only). A press release is the company's own framing; say so where it matters.
    Swedish text should read as natural Swedish, not a word-for-word translation.
