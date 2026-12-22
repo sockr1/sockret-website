@@ -153,6 +153,7 @@
       font-family: 'Noto Serif', serif; font-weight: 600;
       font-size: clamp(3rem, 10vw, 5.5rem); line-height: 1.05;
       letter-spacing: -0.03em; color: var(--accent); margin: 14px 0 22px;
+      text-wrap: balance;
     }
     .answer.yes { color: var(--teal); }
     .verdict-text { max-width: 560px; margin: 0 auto; color: var(--text-soft); font-size: 1.02rem; }
@@ -380,7 +381,7 @@
     function render() {
       const answer = document.getElementById('answer');
       const yes = DATA.verdict.answer === 'yes';
-      answer.textContent = yes ? (LANG === 'sv' ? 'Ja' : 'Yes') : (LANG === 'sv' ? 'Inte än' : 'Not yet');
+      answer.textContent = yes ? (LANG === 'sv' ? 'Ja' : 'Yes') : (LANG === 'sv' ? 'Inte än, om 5 år kanske' : 'Not yet, in 5 years maybe');
       answer.classList.toggle('yes', yes);
       document.getElementById('verdict-text').textContent = t(DATA.verdict);
       document.getElementById('updated').textContent = fmtDate(DATA.lastUpdated);
