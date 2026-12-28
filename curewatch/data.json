@@ -185,13 +185,13 @@
       },
       "updated": "2026-09-23",
       "latest": {
-        "date": "2026-09-23",
+        "date": "2026-11-09",
         "title": {
-          "en": "US asks whether donor islets should be regulated like organs",
-          "sv": "USA frågar om donerade ö-celler ska regleras som organ"
+          "en": "US diabetes association backs regulating donor islets like organs",
+          "sv": "Amerikanska diabetesförbundet vill att donerade ö-celler regleras som organ"
         },
-        "source": "AABB",
-        "url": "https://www.aabb.org/news-resources/news/article/2026/09/23/hhs-seeks-input-on-regulating-deceased-donor-islet-cell-therapies"
+        "source": "American Diabetes Association",
+        "url": "https://diabetes.org/newsroom/press-releases/american-diabetes-association-statement-improving-patient-access-deceased"
       },
       "more": { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/" },
       "sources": [
