@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-28",
   "verdict": {
     "answer": "no",
     "no": [
@@ -51,13 +51,13 @@
       },
       "updated": "2026-12-21",
       "latest": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "title": {
-          "en": "FDA clears the SC451 trial and the first site opens",
-          "sv": "FDA ger klartecken för studien av SC451 och första kliniken öppnar"
+          "en": "What the SC451 trial will test, and what is still unknown about safety",
+          "sv": "Vad studien av SC451 ska pröva och vad vi ännu inte vet om säkerheten"
         },
-        "source": "Sana",
-        "url": "https://investingnews.com/sana-biotechnology-announces-fda-clearance-of-investigational-new-drug-application-for-sc451-a-hypoimmune-pancreatic-islet-cell-therapy-activation-of-first-clinical-site-initiation-of-phase-1-2-study-/"
+        "source": "JDCA",
+        "url": "https://www.thejdca.org/publications/report-library/archived-reports/2026-reports/sana-cleared-to-begin-trial-for-sc451-a-potential-practical-cure.html"
       },
       "more": {
         "label": "Sana",
@@ -144,8 +144,8 @@
         "sv": "Transplantation av donerade ö-celler med ett skonsammare avstötningsläkemedel (Eledon, University of Chicago)."
       },
       "status": {
-        "en": "12 of 12 participants off insulin injections about 10 months after transplant. Small study without a control group, and donor islets are scarce. The FDA has cleared a new trial meant to support approval, but it has not started yet. In December 2026 Breakthrough T1D committed up to $20 million to the programme, tied to milestones.",
-        "sv": "12 av 12 deltagare slutade injicera insulin cirka 10 månader efter transplantationen. Liten studie utan kontrollgrupp, och donerade ö-celler är en bristvara. FDA har gett klartecken för en ny studie som ska ligga till grund för ett godkännande, men den har inte startat än. I december 2026 lovade Breakthrough T1D upp till 20 miljoner dollar till programmet, kopplat till delmål."
+        "en": "Eledon says all 16 people transplanted so far came off insulin injections: the 12 in the first group, followed for a median of 8 months when results were presented in June 2026, and 4 newer ones, where it is too early to say if it lasts. Small studies without a control group, and donor islets are scarce. The FDA has cleared a new trial meant to support approval, but it has not started yet. In December 2026 Breakthrough T1D committed up to $20 million to the programme, tied to milestones.",
+        "sv": "Enligt Eledon har alla 16 som hittills transplanterats kunnat sluta injicera insulin: de 12 i den första gruppen, som hade följts i 8 månader (median) när resultaten presenterades i juni 2026, och 4 nyare, där det är för tidigt att säga om det håller i sig. Små studier utan kontrollgrupp, och donerade ö-celler är en bristvara. FDA har gett klartecken för en ny studie som ska ligga till grund för ett godkännande, men den har inte startat än. I december 2026 lovade Breakthrough T1D upp till 20 miljoner dollar till programmet, kopplat till delmål."
       },
       "updated": "2026-12-18",
       "latest": {
@@ -163,6 +163,8 @@
       },
       "sources": [
         { "label": "Eledon", "url": "https://ir.eledon.com/news-releases/news-release-details/eledon-pharmaceuticals-announces-20-million-funding-commitment" },
+        { "label": "Eledon SEC filing, 17 Dec", "url": "https://www.sec.gov/Archives/edgar/data/0001404281/000119312526501509/d207578d8k.htm" },
+        { "label": "Eledon results, June 2026", "url": "https://www.biospace.com/press-releases/eledon-announces-updated-data-from-investigator-initiated-islet-transplant-trial-of-tegoprubart-in-patients-with-type-1-diabetes-t1d-at-uchicago-medicine" },
         { "label": "Breakthrough T1D UK", "url": "https://breakthrought1d.org.uk/news/12-of-12-trial-participants-are-no-longer-injecting-insulin-thanks-to-new-immunosuppressive-drug-tegoprubart/" },
         { "label": "Investing.com (Eledon SEC filing)", "url": "https://www.investing.com/news/sec-filings/eledon-pharmaceuticals-enters-20-million-funding-agreement-with-breakthrough-t1d-93CH-5094806" }
       ]
@@ -183,13 +185,13 @@
       },
       "updated": "2026-09-23",
       "latest": {
-        "date": "2026-09-23",
+        "date": "2026-11-09",
         "title": {
-          "en": "US asks whether donor islets should be regulated like organs",
-          "sv": "USA frågar om donerade ö-celler ska regleras som organ"
+          "en": "US diabetes association backs regulating donor islets like organs",
+          "sv": "Amerikanska diabetesförbundet vill att donerade ö-celler regleras som organ"
         },
-        "source": "AABB",
-        "url": "https://www.aabb.org/news-resources/news/article/2026/09/23/hhs-seeks-input-on-regulating-deceased-donor-islet-cell-therapies"
+        "source": "American Diabetes Association",
+        "url": "https://diabetes.org/newsroom/press-releases/american-diabetes-association-statement-improving-patient-access-deceased"
       },
       "more": { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/" },
       "sources": [
@@ -214,13 +216,13 @@
       },
       "updated": "2026-12-17",
       "latest": {
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "title": {
-          "en": "First patient dosed in the gene therapy study",
-          "sv": "Första patienten behandlad i genterapistudien"
+          "en": "First person receives a new kind of gene therapy for type 1",
+          "sv": "Första personen får en ny sorts genterapi för typ 1"
         },
-        "source": "Clinical Trials Arena",
-        "url": "https://clinicaltrialsarena.com/news/kriya-doses-first-patient-type-1-diabetes"
+        "source": "ABC News",
+        "url": "https://abcnews.com/Health/person-receives-1st-kind-gene-therapy-type-1/story?id=139097489"
       },
       "more": {
         "label": "Kriya",
@@ -272,8 +274,8 @@
         "sv": "En helt human immunterapi som försöker stoppa immunangreppet strax efter diagnos, för att rädda kvarvarande betaceller."
       },
       "status": {
-        "en": "Enrollment complete in the registrational SAFEGUARD trial (177 people aged 5 to 40). Results expected around the turn of 2027 to 2028.",
-        "sv": "Rekryteringen klar i den registreringsgrundande studien SAFEGUARD (177 personer, 5 till 40 år). Resultat väntas runt årsskiftet 2027/2028."
+        "en": "Enrollment complete in the registrational SAFEGUARD trial (177 people aged 5 to 40). Results expected around the turn of 2027 to 2028. A second trial, the Phase 3 study PRISE, has treated its first patient; it tests the drug up to 2 years after diagnosis.",
+        "sv": "Rekryteringen klar i den registreringsgrundande studien SAFEGUARD (177 personer, 5 till 40 år). Resultat väntas runt årsskiftet 2027/2028. En andra studie, fas 3-studien PRISE, har behandlat sin första patient; den prövar läkemedlet upp till 2 år efter diagnosen."
       },
       "updated": "2026-12-17",
       "latest": {
@@ -290,7 +292,8 @@
         "url": "https://ir.sab.bio/news-events/press-releases"
       },
       "sources": [
-        { "label": "SAB BIO", "url": "https://globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html" }
+        { "label": "SAB BIO", "url": "https://globenewswire.com/news-release/2026/12/17/3423369/0/en/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes.html" },
+        { "label": "SAB BIO, PRISE trial", "url": "https://ir.sab.bio/news-releases/news-release-details/first-patient-dosed-investigator-led-prise-hatg-clinical-trial" }
       ]
     },
     {
@@ -317,10 +320,7 @@
         "source": "Managed Healthcare Executive",
         "url": "https://www.managedhealthcareexecutive.com/view/national-guidance-use-tzield-children-type-1-diabetes"
       },
-      "more": {
-        "label": "Breakthrough T1D",
-        "url": "https://www.breakthrought1d.org/news-and-updates/"
-      },
+      "more": { "label": "Breakthrough T1D", "url": "https://www.breakthrought1d.org/news-and-updates/" },
       "sources": [
         { "label": "FDA", "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3" },
         { "label": "Sanofi (EU)", "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2026/2026-01-12-06-00-00-3216525-en.pdf" },
@@ -546,6 +546,55 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-17",
+      "tag": "progress",
+      "track": "eledon-tegoprubart",
+      "title": {
+        "en": "Four more islet recipients off insulin with tegoprubart, 16 of 16 in total",
+        "sv": "Fyra till slutar med insulin efter ö-cellstransplantation med tegoprubart, totalt 16 av 16"
+      },
+      "body": {
+        "en": "Eledon says four more people came off insulin within four weeks of an islet transplant in Chicago, with long-term blood sugar (HbA1c) in the normal range. Two of them are in a new trial for people who also have chronic kidney disease. The filing does not say how long the four have been followed, so it is too early to know if it lasts. There is no control group, and the filing says nothing about side effects. These are the company's own figures and have not been peer-reviewed.",
+        "sv": "Eledon uppger att ytterligare fyra personer kunde sluta med insulin inom fyra veckor efter en ö-cellstransplantation i Chicago, med ett långtidsblodsocker (HbA1c) inom det normala. Två av dem ingår i en ny studie för personer som också har kronisk njursjukdom. Det framgår inte hur länge de fyra har följts, så det är för tidigt att veta om det håller i sig. Kontrollgrupp saknas och rapporten säger inget om biverkningar. Siffrorna är företagets egna och har inte granskats av oberoende forskare."
+      },
+      "sources": [
+        { "label": "Eledon SEC filing", "url": "https://www.sec.gov/Archives/edgar/data/0001404281/000119312526501509/d207578d8k.htm" },
+        { "label": "Breakthrough T1D on the kidney trial", "url": "https://www.breakthrought1d.org/news-and-updates/tegoprubart-islet-transplants-kidney-disease/" }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "tag": "progress",
+      "title": {
+        "en": "Century asks the FDA to allow a trial of its stem-cell islets",
+        "sv": "Century ansöker hos FDA om att få testa sina ö-celler från stamceller"
+      },
+      "body": {
+        "en": "Century Therapeutics has applied to start the first trial in people of CNTY-813, lab-grown islet cells edited to avoid immune rejection without long-term immunosuppression. The FDA has not announced a decision, and so far it has only been tested in animals (mice and rats), not in people. The company hopes to have first data in the second half of 2027.",
+        "sv": "Century Therapeutics har ansökt om att få starta den första studien på människor av CNTY-813, labbodlade ö-celler som redigerats för att undgå avstötning utan långvarig immunhämning. FDA har inte meddelat något beslut, och hittills har behandlingen bara testats på djur (möss och råttor), inte på människor. Företaget hoppas ha de första resultaten under andra halvåret 2027."
+      },
+      "sources": [
+        { "label": "Century press release (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001850119/000110465926138545/tm2632244d1_ex99-1.htm" },
+        { "label": "Century Q3 2026", "url": "https://biospace.com/press-releases/century-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates" }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "progress",
+      "track": "sab-142",
+      "title": {
+        "en": "First patient treated in a second SAB-142 trial",
+        "sv": "Första patienten behandlad i en andra studie av SAB-142"
+      },
+      "body": {
+        "en": "The PRISE trial tests whether SAB-142 can protect remaining insulin production in people diagnosed up to 2 years ago. It plans to include up to 108 people aged 5 to 40, two thirds on the drug and one third on placebo, and follows them for 12 months. The Phase 3 trial is led by researchers and paid for by Breakthrough T1D and SAB BIO. There are no results yet.",
+        "sv": "Studien PRISE ska visa om SAB-142 kan skydda den insulinproduktion som finns kvar hos personer som fått diagnosen för upp till 2 år sedan. Upp till 108 personer mellan 5 och 40 år ska ingå. Två tredjedelar får läkemedlet och en tredjedel placebo, och de följs i 12 månader. Fas 3-studien leds av forskare och betalas av Breakthrough T1D och SAB BIO. Det finns inga resultat än."
+      },
+      "sources": [
+        { "label": "SAB BIO press release", "url": "https://ir.sab.bio/news-releases/news-release-details/first-patient-dosed-investigator-led-prise-hatg-clinical-trial" }
+      ]
+    },
     {
       "date": "2026-12-21",
       "tag": "milestone",
