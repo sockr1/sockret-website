@@ -44,7 +44,7 @@ const EV=[ // from, to, push (negative floats up), words, what to say if it ends
  {a:7.5,b:10,g:-300,t:['Breakfast. You float up.','Frukost. Du stiger.'],d:['Breakfast does that.','Sådan är frukosten.']},
  {a:10.6,b:12.8,g:380,t:['A brisk walk. You sink faster.','Rask promenad. Du sjunker snabbare.'],d:['It was only a walk.','Det var bara en promenad.']},
  {a:14,b:16.6,bob:1,t:['Stress. Nothing holds still.','Stress. Inget står still.'],d:['Stress gets everyone.','Stressen rår på alla.']},
- {a:17.3,b:18.9,lost:1,t:['Signal lost.','Signalen är borta.'],d:['You couldn\'t even see it.','Du såg det inte ens.']},
+ {a:17.3,b:18.6,lost:1,t:['Signal lost.','Signalen är borta.'],d:['You couldn\'t even see it.','Du såg det inte ens.']},
  {a:19.5,b:21,t:['Pizza. Nothing happens.','Pizza. Ingenting händer.'],d:['And the pizza hasn\'t even started.','Och pizzan har inte ens börjat.']},
  {a:21.3,b:23.2,g:-340,t:['There\'s the pizza.','Där kom pizzan.'],d:['Pizza. Always the pizza.','Pizzan. Alltid pizzan.']},
  {a:23.7,b:28,dark:1,t:['Lights out.','Natten är mörk.'],d:['Nobody saw it coming.','Ingen såg det komma.']},
@@ -74,7 +74,8 @@ function drawA(){
  const h=hr(),e=evNow(h),px=min(vw*.3,210),o=A.dist-px,H=h%24,dk=H<5||H>20.5;scene(h,A.dist);
  for(let i=0;i<GATES;i++){const X=gx(i)-o-PW/2;if(X<-PW||X>vw)continue;const c=gy(i),g=gap(i)/2;pillar(X,-20,c-g,C.hi,1);pillar(X,c+g,VH+4,C.lo,0)}
  for(let i=A.trail.length-1;i>=0;i-=14){const[d,y,l]=A.trail[i];if(l||d-o<0)continue;x.fillStyle=dk?'rgba(240,232,246,.75)':'rgba(92,74,110,.55)';x.beginPath();x.arc(d-o,y+4,2.6,0,7);x.fill()}
- if(state!='dead'&&state!='over'){const lost=e&&e.lost&&state=='play',al=lost?(A.t%.8<.13?.6:0):1;if(al){x.globalAlpha=al;figure(px,A.y,cl(A.v/1500,-.25,.35),A.flap,dk);x.globalAlpha=1}}
+ // signal lost: a faint outline that blinks, and every tap shows you for a moment
+ if(state!='dead'&&state!='over'){const lost=e&&e.lost&&state=='play',al=lost?max(.25,A.flap,A.t%.8<.25?.7:0):1;if(al){x.globalAlpha=al;figure(px,A.y,cl(A.v/1500,-.25,.35),A.flap,dk);x.globalAlpha=1}}
  const n=EV.find(q=>q.dark);if(h>n.a-.5&&h<n.b+.5){const al=cl(min(h-n.a+.5,n.b+.5-h),0,1)*.95,g=x.createRadialGradient(px+45,A.y,70,px+45,A.y,215);g.addColorStop(0,'rgba(26,20,40,0)');g.addColorStop(1,`rgba(26,20,40,${al})`);x.fillStyle=g;x.fillRect(0,0,vw,VH)}
  for(const b of A.bits){x.save();x.translate(px+b.x,b.y);x.rotate(b.r);x.globalAlpha=max(0,b.l);x.fillStyle=b.c;x.beginPath();x.ellipse(0,0,8,4,0,0,7);x.fill();x.restore()}
  if(state=='play'){const s=EV.find(q=>h>q.a-.6&&h<q.a+1.1);if(s)chip(L(s.t),vw/2,34);else if(A.day==1&&A.dist<200)chip(L(['Tap to float','Tryck för att flyga']),vw/2,34)}}
