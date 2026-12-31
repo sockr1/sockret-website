@@ -526,6 +526,11 @@
       .nav-play-short { display: inline; }
       footer { padding: 28px 20px; }
     }
+    @media (min-width: 701px) and (max-width: 900px) {
+      nav { padding: 20px; }
+      .nav-links { gap: 14px; }
+      .nav-links a { letter-spacing: 0; white-space: nowrap; }
+    }
     @media (max-width: 370px) {
       nav { padding: 12px; gap: 8px; }
       .lang-btn { padding: 4px 7px; }
@@ -572,6 +577,7 @@
       <li><a href="#features" data-en>Features</a><a href="#features" data-sv>Funktioner</a></li>
       <li><a href="#setup" data-en>Setup</a><a href="#setup" data-sv>Kom igång</a></li>
       <li class="nav-cw"><a href="/curewatch/">Curewatch</a></li>
+      <li class="nav-gm"><a href="/games/" data-en>Games</a><a href="/games/" data-sv>Spel</a></li>
     </ul>
     <a href="https://play.google.com/store/apps/details?id=com.sockret.play" class="btn-primary nav-play" target="_blank" rel="noopener" aria-label="Google Play">
       <svg width="14" height="15" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M2.7 2.6c0-1.4 1.7-2.2 2.7-1.5L19.2 11c1.5 1 1.5 3 0 4L5.4 24.9c-1 .7-2.7-.1-2.7-1.5z"/></svg><span class="nav-play-text">Google Play</span><span class="nav-play-short"><span data-en>Get app</span><span data-sv>Hämta</span></span>
@@ -603,6 +609,7 @@
     <p class="hero-note fu d4" data-en>Free · Android 8.0+ · Your data stays on your device · Now on Google Play</p>
     <p class="hero-note fu d4" data-sv>Gratis · Android 8.0+ · Din data stannar på enheten · Finns nu på Google Play</p>
     <p class="hero-curewatch fu d4"><a href="/curewatch/"><span data-en>New: Curewatch, how close is a cure for type 1? &rarr;</span><span data-sv>Nytt: Curewatch, hur nära är ett botemedel mot typ 1? &rarr;</span></a></p>
+    <p class="hero-curewatch fu d4"><a href="/games/"><span data-en>New: two small games, one of them really difficult &rarr;</span><span data-sv>Nytt: två små spel, varav ett riktigt svårt &rarr;</span></a></p>
   </div>
 
   <!-- What's new in 1.0 -->
@@ -916,6 +923,7 @@
     <p class="footer-note" data-sv>Inte en medicinsk produkt. Ersätter inte din officiella sensorapp eller medicinsk rådgivning. Använd alltid LibreLink eller Dexcom som primär källa för behandlingsbeslut.</p>
     <p style="font-size: 0.75rem;"><a href="https://github.com/sockr1/sockret-website/blob/main/PRIVACY_POLICY.md" style="color: var(--text-hint);"><span data-en>Privacy policy</span><span data-sv>Integritetspolicy</span></a></p>
     <p style="font-size: 0.75rem;"><a href="/curewatch/" style="color: var(--text-hint);"><span data-en>Curewatch: type 1 cure tracker</span><span data-sv>Curewatch: bevakning av botemedel mot typ 1</span></a></p>
+    <p style="font-size: 0.75rem;"><a href="/games/" style="color: var(--text-hint);"><span data-en>Games</span><span data-sv>Spel</span></a></p>
     <p style="font-size: 0.75rem; color: var(--text-hint);">sockret.app</p>
   </footer>
 

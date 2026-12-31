@@ -135,6 +135,11 @@
       .nav-play svg, .nav-play-text { display: none; }
       .nav-play-short { display: inline; }
     }
+    @media (min-width: 701px) and (max-width: 900px) {
+      nav { padding: 20px; }
+      .nav-links { gap: 14px; }
+      .nav-links a { letter-spacing: 0; white-space: nowrap; }
+    }
     @media (max-width: 370px) {
       nav { padding: 12px; gap: 8px; }
       .lang-btn { padding: 4px 7px; }
@@ -258,6 +263,7 @@
       <li><a href="/#features" data-en>Features</a><a href="/#features" data-sv>Funktioner</a></li>
       <li><a href="/#setup" data-en>Setup</a><a href="/#setup" data-sv>Kom igång</a></li>
       <li class="nav-cw"><a href="/curewatch/" aria-current="page">Curewatch</a></li>
+      <li class="nav-gm"><a href="/games/" data-en>Games</a><a href="/games/" data-sv>Spel</a></li>
     </ul>
     <a href="https://play.google.com/store/apps/details?id=com.sockret.play" class="btn-primary nav-play" target="_blank" rel="noopener" aria-label="Google Play">
       <svg width="14" height="15" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M2.7 2.6c0-1.4 1.7-2.2 2.7-1.5L19.2 11c1.5 1 1.5 3 0 4L5.4 24.9c-1 .7-2.7-.1-2.7-1.5z"/></svg><span class="nav-play-text">Google Play</span><span class="nav-play-short"><span data-en>Get app</span><span data-sv>Hämta</span></span>
