@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Games · Sockret</title>
+  <meta name="description" content="Two small games from Sockret. In range is a really difficult one, Grow a day is a calm one. Both turn a day into a flower." />
+  <link rel="icon" type="image/x-icon" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:           #F5F0EB;
+      --card:         #EDE8E2;
+      --card-deep:    #E4DDD5;
+      --text:         #3D3240;
+      --text-soft:    #7A6E82;
+      --text-hint:    #B0A4BA;
+      --accent:       #5C4A6E;
+      --accent-light: #7A6490;
+      --accent-soft:  #EAE4F0;
+      --teal:         #4A8C7A;
+      --teal-soft:    #C5D8D1;
+      --rose:         #C24A4A;
+      --rose-soft:    #F2DCE0;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 { font-family: 'Noto Serif', serif; }
+    a { color: var(--accent); }
+
+    /* Nav, identical to the Sockret page (keep the two in sync) */
+    /* Lang toggle */
+    .lang-toggle { display: flex; gap: 6px; }
+
+    .lang-btn {
+      background: transparent;
+      border: 1.5px solid rgba(92,74,110,0.2);
+      color: var(--text-soft);
+      font-family: 'Noto Sans', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.06em;
+      padding: 5px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #F5F0EB;
+    }
+
+    /* Nav */
+    nav {
+      position: sticky;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+      background: rgba(245, 240, 235, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(92, 74, 110, 0.08);
+      gap: 16px;
+    }
+
+    .nav-left { display: flex; align-items: center; gap: 20px; }
+
+    .nav-logo {
+      font-family: 'Noto Serif', serif;
+      font-size: 1.4rem;
+      color: var(--accent);
+      text-decoration: none;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+
+    .nav-links a {
+      color: var(--text-soft);
+      text-decoration: none;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #F5F0EB;
+      text-decoration: none;
+      padding: 16px 32px;
+      border-radius: 12px;
+      font-family: 'Noto Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--accent-light); transform: translateY(-1px); }
+
+    .nav-links a[aria-current="page"] { color: var(--accent); font-weight: 500; }
+    .nav-play { padding: 10px 20px; font-size: 0.82rem; white-space: nowrap; }
+    .nav-play-short { display: none; }
+    @media (max-width: 700px) {
+      nav { padding: 14px 16px; gap: 10px; }
+      .nav-left { gap: 10px; }
+      .nav-logo { font-size: 1.25rem; }
+      .lang-btn { padding: 4px 9px; }
+      .nav-links { gap: 0; }
+      .nav-links li:not(.nav-gm) { display: none; }
+      .nav-links a { font-size: 0.74rem; }
+      .nav-play { padding: 8px 12px; font-size: 0.76rem; flex-shrink: 0; }
+      .nav-play svg, .nav-play-text { display: none; }
+      .nav-play-short { display: inline; }
+    }
+    @media (min-width: 701px) and (max-width: 900px) {
+      nav { padding: 20px; }
+      .nav-links { gap: 14px; }
+      .nav-links a { letter-spacing: 0; white-space: nowrap; }
+    }
+    @media (max-width: 370px) {
+      nav { padding: 12px; gap: 8px; }
+      .lang-btn { padding: 4px 7px; }
+    }
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(92,74,110,0.08);
+      padding: 36px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-logo { font-family: 'Noto Serif', serif; font-size: 1.05rem; color: var(--accent); }
+    .footer-note { font-size: 0.75rem; color: var(--text-hint); max-width: 400px; line-height: 1.6; }
+
+    @media (max-width: 700px) { footer { padding: 28px 20px; } }
+
+    /* Hide/show lang content */
+    [data-sv] { display: none; }
+    body.sv [data-en] { display: none; }
+    body.sv [data-sv] { display: revert; }
+
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+    /* Choosing a game */
+    main { max-width: 1120px; margin: 0 auto; padding: 56px 24px 72px; }
+    main h1 { font-size: clamp(2.4rem, 7vw, 3.6rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
+    main > p { color: var(--text-soft); font-weight: 400; margin-top: 10px; }
+    .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px; margin: 32px 0 28px; }
+    .game { display: flex; flex-direction: column; background: var(--card); border-radius: 24px; overflow: hidden; color: var(--text); text-decoration: none; transition: transform 0.15s; }
+    .game:hover { transform: translateY(-3px); }
+    .game canvas { display: block; width: 100%; aspect-ratio: 4 / 3; background: #CFE3DF; }
+    .game div { display: flex; flex-direction: column; flex: 1; align-items: flex-start; padding: 20px 24px 24px; }
+    .game h2 { font-size: 1.6rem; font-weight: 600; line-height: 1.2; }
+    .game p { font-weight: 400; color: var(--text-soft); margin: 6px 0 18px; }
+    .game .btn-primary { margin-top: auto; padding: 12px 28px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #E3A94B; outline-offset: 2px; }
+
+    /* Playing: the game takes the whole window */
+    [hidden] { display: none !important; }
+    body.playing { overflow: hidden; }
+    #play { position: fixed; inset: 0; height: 100dvh; z-index: 200; background: var(--bg); display: flex; flex-direction: column; align-items: center; font-weight: 400; line-height: 1.4; }
+    #play button, #play .get { font: 600 1rem 'Noto Sans', sans-serif; min-height: 44px; border: 0; border-radius: 12px; padding: 0 18px; background: var(--card-deep); color: var(--text); cursor: pointer; touch-action: manipulation; }
+    #bar { width: 100%; max-width: 960px; display: flex; align-items: center; gap: 12px; padding: max(8px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 8px max(12px, env(safe-area-inset-left)); }
+    #back { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 12px; background: var(--card-deep); color: var(--accent); }
+    #fl { flex: none; width: 72px; height: 72px; }
+    #clock { font: 600 1.9rem/1 'Noto Serif', serif; font-variant-numeric: tabular-nums; }
+    #note, #best { color: #6C6074; font-size: 0.875rem; }
+    #note { margin-top: 4px; }
+    #best { margin-left: auto; text-align: right; flex: none; }
+    #best b { display: block; color: var(--text); font-size: 1.1rem; font-weight: 600; }
+    #stage { position: relative; flex: 1; min-height: 0; width: 100%; max-width: 960px; overflow: hidden; background: #CFE3DF; }
+    #cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; outline: none; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+    #over { position: absolute; inset: 0; display: flex; padding: 12px; background: rgba(61, 50, 64, 0.28); cursor: pointer; overflow: auto; }
+    #panel { margin: auto; background: var(--bg); border-radius: 24px; padding: 18px 20px 20px; max-width: 370px; width: 100%; text-align: center; box-shadow: 0 14px 40px rgba(40, 30, 50, 0.3); }
+    #big { width: min(210px, 26vh); height: min(210px, 26vh); }
+    #ot { font-size: 1.7rem; font-weight: 600; line-height: 1.15; margin: 4px 0 8px; text-wrap: balance; }
+    #op { color: #6C6074; margin-bottom: 16px; }
+    #play #go { background: var(--accent); color: #F5F0EB; padding: 0 28px; }
+    #geos { margin-top: 14px; }
+    #play #geos button { font-size: 0.875rem; padding: 0 11px; }
+    #play #geos button[aria-pressed=true] { background: var(--accent-soft); box-shadow: inset 0 0 0 2px var(--accent); }
+    #after { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 4px 10px; justify-content: center; align-items: center; cursor: default; }
+    #play .get { background: none; color: var(--accent); font-weight: 400; font-size: 0.9rem; padding: 0 8px; display: inline-flex; align-items: center; }
+    #nudge { position: absolute; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); display: flex; gap: 12px; max-width: 560px; margin: auto; }
+    #play #nudge button { flex: 1; min-height: 60px; background: #FBF8F5; border-radius: 18px; box-shadow: 0 3px 10px rgba(40, 30, 50, 0.22); user-select: none; -webkit-user-select: none; }
+    #nudge button:active { transform: translateY(2px); }
+    @media (max-height: 480px) {
+      #fl { width: 48px; height: 48px; }
+      #clock { font-size: 1.4rem; }
+      #panel { max-width: 580px; display: grid; grid-template-columns: auto 1fr; column-gap: 20px; align-items: center; }
+      #big { width: 150px; height: 150px; grid-row: 1 / span 5; }
+      #op { margin-bottom: 10px; }
+      #go { justify-self: center; }
+      #play #nudge button { min-height: 46px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="choose">
+  <nav>
+    <div class="nav-left">
+      <a href="/" class="nav-logo">Sockret</a>
+      <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('en')" id="btn-en">EN</button>
+        <button class="lang-btn" onclick="setLang('sv')" id="btn-sv">SV</button>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="/#features" data-en>Features</a><a href="/#features" data-sv>Funktioner</a></li>
+      <li><a href="/#setup" data-en>Setup</a><a href="/#setup" data-sv>Kom igång</a></li>
+      <li class="nav-cw"><a href="/curewatch/">Curewatch</a></li>
+      <li class="nav-gm"><a href="/games/" aria-current="page" data-en>Games</a><a href="/games/" aria-current="page" data-sv>Spel</a></li>
+    </ul>
+    <a href="https://play.google.com/store/apps/details?id=com.sockret.play" class="btn-primary nav-play" target="_blank" rel="noopener" aria-label="Google Play">
+      <svg width="14" height="15" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M2.7 2.6c0-1.4 1.7-2.2 2.7-1.5L19.2 11c1.5 1 1.5 3 0 4L5.4 24.9c-1 .7-2.7-.1-2.7-1.5z"/></svg><span class="nav-play-text">Google Play</span><span class="nav-play-short"><span data-en>Get app</span><span data-sv>Hämta</span></span>
+    </a>
+  </nav>
+
+  <main>
+    <h1><span data-en>Games</span><span data-sv>Spel</span></h1>
+    <p data-en>Two ways to get through a day. Both end in a flower.</p><p data-sv>Två sätt att ta sig genom en dag. Båda slutar i en blomma.</p>
+
+    <div class="games">
+      <a class="game" href="#in-range">
+        <canvas id="p0" aria-hidden="true"></canvas>
+        <div>
+          <h2><span data-en>In range</span><span data-sv>Inom målet</span></h2>
+          <p data-en>The really difficult one. Tap to float between the highs and the lows, past breakfast, stress and pizza, until morning.</p><p data-sv>Det riktigt svåra. Tryck för att flyga mellan högt och lågt, förbi frukost, stress och pizza, ända till morgonen.</p>
+          <span class="btn-primary"><span data-en>Play</span><span data-sv>Spela</span></span>
+        </div>
+      </a>
+      <a class="game" href="#grow-a-day">
+        <canvas id="p1" aria-hidden="true"></canvas>
+        <div>
+          <h2><span data-en>Grow a day</span><span data-sv>Odla en dag</span></h2>
+          <p data-en>The calm one. Nudge the line through a day where everything you do lands a little late. You can't lose.</p><p data-sv>Det lugna. Knuffa linjen genom en dag där allt du gör landar lite för sent. Du kan inte förlora.</p>
+          <span class="btn-primary"><span data-en>Play</span><span data-sv>Spela</span></span>
+        </div>
+      </a>
+    </div>
+
+    <p data-en>These are just games, not advice about treatment. Your results stay in this browser.</p><p data-sv>Det här är bara spel, inte råd om behandling. Dina resultat stannar i den här webbläsaren.</p>
+  </main>
+
+  <footer>
+    <span class="footer-logo">Sockret</span>
+    <p class="footer-note" data-en>Not a medical device. Does not replace your official sensor app or medical advice. Always use LibreLink or Dexcom as your primary source for treatment decisions.</p>
+    <p class="footer-note" data-sv>Inte en medicinsk produkt. Ersätter inte din officiella sensorapp eller medicinsk rådgivning. Använd alltid LibreLink eller Dexcom som primär källa för behandlingsbeslut.</p>
+    <p style="font-size: 0.75rem;"><a href="https://github.com/sockr1/sockret-website/blob/main/PRIVACY_POLICY.md" style="color: var(--text-hint);"><span data-en>Privacy policy</span><span data-sv>Integritetspolicy</span></a></p>
+    <p style="font-size: 0.75rem;"><a href="/curewatch/" style="color: var(--text-hint);"><span data-en>Curewatch: type 1 cure tracker</span><span data-sv>Curewatch: bevakning av botemedel mot typ 1</span></a></p>
+    <p style="font-size: 0.75rem; color: var(--text-hint);">sockret.app</p>
+  </footer>
+  </div>
+
+  <div id="play" hidden>
+    <div id="bar">
+      <a id="back" href="#"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg><span class="sr"><span data-en>Back to games</span><span data-sv>Tillbaka till spelen</span></span></a>
+      <canvas id="fl" aria-hidden="true"></canvas>
+      <div><div id="clock">06:00</div><p id="note"></p></div>
+      <div id="best"></div>
+    </div>
+    <div id="stage">
+      <canvas id="cv" tabindex="0" role="img" aria-labelledby="gname"></canvas><span id="gname" class="sr"></span>
+      <div id="nudge" hidden>
+        <button id="dn"><span data-en>Nudge down</span><span data-sv>Knuffa ner</span></button>
+        <button id="up"><span data-en>Nudge up</span><span data-sv>Knuffa upp</span></button>
+      </div>
+      <div id="over"><div id="panel">
+        <canvas id="big" aria-hidden="true"></canvas>
+        <h2 id="ot"></h2>
+        <p id="op"></p>
+        <button id="go"></button>
+        <div id="geos"><button data-g="bloom"><span data-en>Bloom</span><span data-sv>Blom</span></button> <button data-g="aster">Aster</button> <button data-g="fmn"><span data-en>Forget-me-not</span><span data-sv>Förgätmigej</span></button></div>
+        <div id="after"><button id="share"><span data-en>Share my flower</span><span data-sv>Dela min blomma</span></button><a class="get" href="/"><span data-en>What is Sockret?</span><span data-sv>Vad är Sockret?</span></a></div>
+      </div></div>
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('sv', lang === 'sv');
+      document.documentElement.lang = lang;
+      ['en', 'sv'].forEach(l => {
+        const btn = document.getElementById('btn-' + l);
+        btn.classList.toggle('active', l === lang);
+        btn.setAttribute('aria-pressed', String(l === lang));
+      });
+      try { localStorage.setItem('sockret-lang', lang); } catch (e) {}
+      dispatchEvent(new Event('langchange'));
+    }
+
+    let saved = null;
+    try { saved = localStorage.getItem('sockret-lang'); } catch (e) {}
+    setLang(saved || (navigator.language.startsWith('sv') ? 'sv' : 'en'));
+  </script>
+  <script src="/games/flowers.js"></script>
+  <script src="/games/games.js"></script>
+
+  <!-- Vercel Web Analytics, as on the other pages -->
+  <script defer src="/_vercel/insights/script.js"></script>
+
+</body>
+</html>
